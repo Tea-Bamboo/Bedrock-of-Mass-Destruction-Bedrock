@@ -1,0 +1,113 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:mob_ward",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "moon:part": ["bottom", "middle", "top"],
+                "moon:facing": ["north", "east", "south", "west"]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 10
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 1200
+            },
+            "tag:minecraft:is_pickaxe_item_destructible": {},
+            "tag:minecraft:diamond_tier_destructible": {},
+            "minecraft:movable": {
+                "movement_type": "immovable"
+            },
+            "minecraft:loot": "loot_tables/empty.json",
+            "minecraft:map_color": "#191919",
+            "minecraft:light_emission": 15,
+            "minecraft:light_dampening": 0,
+            "minecraft:collision_box": {
+                "origin": [-2, 0, -2],
+                "size": [4, 16, 4]
+            },
+            "minecraft:selection_box": {
+                "origin": [-2, 0, -2],
+                "size": [4, 16, 4]
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.moon.mob_ward",
+                "bone_visibility": {
+                    "bottom": "q.block_state('moon:part') == 'bottom'",
+                    "middle": "q.block_state('moon:part') == 'middle'",
+                    "top": "q.block_state('moon:part') == 'top'"
+                }
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:mob_ward",
+                    "render_method": "alpha_test_single_sided"
+                },
+                "noshade": {
+                    "texture": "moon:mob_ward",
+                    "render_method": "alpha_test_single_sided",
+                    "face_dimming": false
+                }
+            },
+            "netease:block_entity": {
+                "tick": true
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            },
+            "netease:custom_tips": {
+                "value": "%name%\n§8放置后，64格范围内将不再生成怪物"
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('moon:part') == 'bottom'",
+                "components": {
+                    "minecraft:loot": "loot_tables/moon/blocks/mob_ward.json"
+                }
+            },
+            {
+                "condition": "q.block_state('moon:part') == 'top'",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-3, 0, -3],
+                        "size": [6, 16, 6]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-3, 0, -3],
+                        "size": [6, 16, 6]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, -90, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 180, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 90, 0]
+                    }
+                }
+            }
+        ]
+    }
+}

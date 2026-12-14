@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:void_thorn",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:icon": "moon:void_thorn",
+            "minecraft:hover_text_color": "aqua"
+        }
+    }
+}

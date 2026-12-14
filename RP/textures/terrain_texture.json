@@ -1,0 +1,25 @@
+{
+    "resource_pack_name": "moon",
+    "texture_name": "atlas.terrain",
+    "padding": 8,
+    "num_mip_levels": 4,
+    "texture_data": {
+        "moon:chiseled_stone_altar": { "textures": "textures/blocks/moon/chiseled_stone_altar" },
+        "moon:chiseled_stone_altar_lit": { "textures": "textures/blocks/moon/chiseled_stone_altar_lit" },
+        "moon:dark_chiseled_stone_bricks": { "textures": "textures/blocks/moon/dark_chiseled_stone_bricks" },
+        "moon:gauntlet_blackstone": { "textures": "textures/blocks/moon/gauntlet_blackstone" },
+        "moon:levitation_block": { "textures": "textures/blocks/moon/levitation_block" },
+        "moon:mob_ward": { "textures": "textures/blocks/moon/mob_ward" },
+        "moon:monolith": { "textures": "textures/blocks/moon/monolith" },
+        "moon:obsidilith_end_frame": { "textures": "textures/blocks/moon/obsidilith_end_frame" },
+        "moon:obsidilith_end_frame_side": { "textures": "textures/blocks/moon/obsidilith_end_frame_side" },
+        "moon:obsidilith_rune": { "textures": "textures/blocks/moon/obsidilith_rune" },
+        "moon:vine_wall": { "textures": "textures/blocks/moon/vine_wall" },
+        "moon:empty": { "textures": "textures/blocks/moon/empty" },
+        "moon:void_lily": { "textures": "textures/blocks/moon/void_lily" },
+        "moon:spore_blossom": { "textures": "textures/blocks/spore_blossom" },
+        "moon:spore_blossom_base": { "textures": "textures/blocks/spore_blossom_base" },
+        "moon:chiseled_stone_bricks": { "textures": "textures/blocks/stonebrick_carved" },
+        "moon:polished_blackstone_bricks": { "textures": "textures/blocks/polished_blackstone_bricks" }
+    }
+}

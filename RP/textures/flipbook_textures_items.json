@@ -1,0 +1,8 @@
+[
+    {
+        "flipbook_texture": "textures/items/moon/obsidian_heart",
+        "atlas_tile": "moon:obsidian_heart",
+        "ticks_per_frame": 4,
+        "blend_frames": true
+    }
+]

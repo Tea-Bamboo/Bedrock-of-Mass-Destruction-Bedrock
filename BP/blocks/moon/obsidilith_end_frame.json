@@ -1,0 +1,56 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:obsidilith_end_frame",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "moon:eye": [false, true]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": false,
+            "minecraft:destructible_by_explosion": false,
+            "minecraft:movable": {
+                "movement_type": "immovable"
+            },
+            "minecraft:light_emission": 1,
+            "minecraft:light_dampening": 0,
+            "minecraft:map_color": "#667F33",
+            "minecraft:collision_box": {
+                "origin": [-8, 0, -8],
+                "size": [16, 13, 16]
+            },
+            "minecraft:selection_box": {
+                "origin": [-8, 0, -8],
+                "size": [16, 13, 16]
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.moon.obsidilith_end_frame",
+                "bone_visibility": {
+                    "eye": "q.block_state('moon:eye')"
+                }
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:obsidilith_end_frame_side",
+                    "render_method": "opaque"
+                },
+                "up": {
+                    "texture": "moon:obsidilith_end_frame",
+                    "render_method": "opaque"
+                },
+                "down": {
+                    "texture": "obsidian",
+                    "render_method": "opaque"
+                },
+                "eye": {
+                    "texture": "endframe_eye",
+                    "render_method": "opaque"
+                }
+            }
+        }
+    }
+}

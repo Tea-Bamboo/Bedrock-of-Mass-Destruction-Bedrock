@@ -1,0 +1,29 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.moon.lich": {
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Texture.default"],
+            "part_visibility": [
+                { "crown_crystals": false },
+                { "crystal": false },
+                { "leftEye": false },
+                { "rightEye": false }
+            ]
+        },
+        "controller.render.moon.lich_glow": {
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Texture.default"],
+            "part_visibility": [
+                { "*": false },
+                { "crown_crystals": true },
+                { "crystal": true },
+                { "leftEye": true },
+                { "rightEye": true }
+            ],
+            "ignore_lighting": true
+        }
+    }
+}

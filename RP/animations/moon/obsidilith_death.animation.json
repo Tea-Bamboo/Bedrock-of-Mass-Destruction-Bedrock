@@ -1,0 +1,17 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.moon.obsidilith.death_upright": {
+            "loop": true,
+            "bones": {
+                "upright": {
+                    "rotation": [
+                        0,
+                        0,
+                        "-90 * math.min(1, math.sqrt(math.max(0, query.death_ticks - 1 + query.frame_alpha) / 20 * 1.6))"
+                    ]
+                }
+            }
+        }
+    }
+}

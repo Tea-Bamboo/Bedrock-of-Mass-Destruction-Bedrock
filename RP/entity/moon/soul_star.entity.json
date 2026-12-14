@@ -1,0 +1,25 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:soul_star",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/items/moon/soul_star"
+            },
+            "geometry": {
+                "default": "geometry.moon.petal_blade"
+            },
+            "animations": {
+                "billboard": "animation.actor.billboard"
+            },
+            "scripts": {
+                "scale": "0.5",
+                "animate": ["billboard"]
+            },
+            "render_controllers": ["controller.render.moon.petal_blade"]
+        }
+    }
+}

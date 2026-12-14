@@ -1,0 +1,17 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:obsidian_heart",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:icon": "moon:obsidian_heart",
+            "minecraft:hover_text_color": "aqua",
+            "netease:frame_anim_in_scene": {
+                "texture_path": "textures/items/moon/obsidian_heart",
+                "ticks_per_frame": 4
+            }
+        }
+    }
+}

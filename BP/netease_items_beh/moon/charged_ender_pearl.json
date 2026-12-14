@@ -1,0 +1,22 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:charged_ender_pearl",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "netease:fire_resistant": {
+                "value": true
+            },
+            "netease:cooldown": {
+                "category": "moon:charged_ender_pearl",
+                "duration": 9
+            },
+            "netease:customtips": {
+                "value": "%name%\n§8可重复使用\n§8传送后给予瞬间的抗性提升效果"
+            }
+        }
+    }
+}

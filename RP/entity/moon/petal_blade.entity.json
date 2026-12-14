@@ -1,0 +1,29 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:petal_blade",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/moon/petal_blade"
+            },
+            "geometry": {
+                "default": "geometry.moon.petal_blade"
+            },
+            "animations": {
+                "billboard": "animation.actor.billboard",
+                "trail_controller": "controller.animation.moon.petal_blade"
+            },
+            "particle_effects": {
+                "trail": "moon:petal_blade"
+            },
+            "scripts": {
+                "scale": "0.5",
+                "animate": ["billboard", "trail_controller"]
+            },
+            "render_controllers": ["controller.render.moon.petal_blade"]
+        }
+    }
+}

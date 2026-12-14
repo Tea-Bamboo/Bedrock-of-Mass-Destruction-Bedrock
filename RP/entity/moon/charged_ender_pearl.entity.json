@@ -1,0 +1,25 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:charged_ender_pearl",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/items/moon/charged_ender_pearl"
+            },
+            "geometry": {
+                "default": "geometry.moon.petal_blade"
+            },
+            "animations": {
+                "billboard": "animation.actor.billboard"
+            },
+            "scripts": {
+                "scale": "0.5",
+                "animate": ["billboard"]
+            },
+            "render_controllers": ["controller.render.moon.petal_blade"]
+        }
+    }
+}

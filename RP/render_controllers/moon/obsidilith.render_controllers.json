@@ -1,0 +1,63 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.moon.obsidilith": {
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Texture.default"],
+            "part_visibility": [{ "middle_runes": false }]
+        },
+        "controller.render.moon.obsidilith_runes": {
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Texture.runes_grey"],
+            "part_visibility": [
+                { "*": false },
+                { "middle_runes": "query.mod.moon_obsidilith_attack <= 0" }
+            ]
+        },
+        "controller.render.moon.obsidilith_runes_lit": {
+            "arrays": {
+                "textures": {
+                    "Array.runes": [
+                        "Texture.runes_grey",
+                        "Texture.runes_orange",
+                        "Texture.runes_red",
+                        "Texture.runes_comet_blue",
+                        "Texture.runes_ender_purple",
+                        "Texture.default"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Array.runes[(query.mod.moon_obsidilith_attack >= 5 && query.mod.moon_obsidilith_attack <= 9) ? query.mod.moon_obsidilith_attack - 4 : 0]"],
+            "part_visibility": [
+                { "*": false },
+                { "middle_runes": "query.mod.moon_obsidilith_attack > 0" }
+            ],
+            "ignore_lighting": true
+        },
+        "controller.render.moon.obsidilith_armor": {
+            "arrays": {
+                "textures": {
+                    "Array.armor": [
+                        "Texture.armor_white",
+                        "Texture.armor_orange",
+                        "Texture.armor_red",
+                        "Texture.armor_comet_blue",
+                        "Texture.armor_ender_purple"
+                    ]
+                }
+            },
+            "geometry": "Geometry.armor",
+            "materials": [{ "*": "Material.armor" }],
+            "textures": ["Array.armor[(query.mod.moon_obsidilith_attack >= 5 && query.mod.moon_obsidilith_attack <= 8) ? query.mod.moon_obsidilith_attack - 4 : 0]"],
+            "uv_anim": {
+                "offset": ["variable.armor_uv", "variable.armor_uv"],
+                "scale": [1.0, 1.0]
+            },
+            "ignore_lighting": true
+        }
+    }
+}

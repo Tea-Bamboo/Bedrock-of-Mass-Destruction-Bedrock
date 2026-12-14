@@ -1,0 +1,13 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.moon.obsidilith.armor_scale": {
+            "loop": true,
+            "bones": {
+                "armor_scale": {
+                    "scale": [1.08, 1.05, 1.08]
+                }
+            }
+        }
+    }
+}

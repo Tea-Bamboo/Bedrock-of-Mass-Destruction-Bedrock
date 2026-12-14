@@ -1,0 +1,417 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.moon.void_blossom": {
+            "initial_state": "spawn",
+            "states": {
+                "spawn": {
+                    "animations": [
+                        "spawn"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "idle": {
+                    "animations": [
+                        "idle"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        }
+                    ]
+                },
+                "spike_a": {
+                    "animations": [
+                        "spike"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_b": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "spike_b": {
+                    "animations": [
+                        "spike"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "spike_wave_a": {
+                    "animations": [
+                        "spike_wave"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_b": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "spike_wave_b": {
+                    "animations": [
+                        "spike_wave"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "spore_a": {
+                    "animations": [
+                        "spore"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_b": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "spore_b": {
+                    "animations": [
+                        "spore"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "leaf_blade_a": {
+                    "animations": [
+                        "leaf_blade"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_b": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "leaf_blade_b": {
+                    "animations": [
+                        "leaf_blade"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "blossom_a": {
+                    "animations": [
+                        "blossom"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_b": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "blossom_b": {
+                    "animations": [
+                        "blossom"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_void_blossom_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "death": "variable.death_start >= 0 || !query.is_alive"
+                        },
+                        {
+                            "spike_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 4"
+                        },
+                        {
+                            "spike_wave_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 5"
+                        },
+                        {
+                            "spore_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 7"
+                        },
+                        {
+                            "leaf_blade_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 8"
+                        },
+                        {
+                            "blossom_a": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 9"
+                        },
+                        {
+                            "idle": "query.mod.moon_void_blossom_anim_seq != variable.anim_seq && query.mod.moon_void_blossom_anim == 6"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "death": {
+                    "animations": [
+                        "death"
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:blazing_eye",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:icon": "moon:blazing_eye",
+            "minecraft:hover_text_color": "aqua"
+        }
+    }
+}

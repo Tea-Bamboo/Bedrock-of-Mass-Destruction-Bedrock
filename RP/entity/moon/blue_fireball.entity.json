@@ -1,0 +1,29 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:blue_fireball",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/moon/blue_magic_missile"
+            },
+            "geometry": {
+                "default": "geometry.moon.petal_blade"
+            },
+            "animations": {
+                "billboard": "animation.actor.billboard",
+                "trail_controller": "controller.animation.moon.spore_ball"
+            },
+            "particle_effects": {
+                "trail": "moon:soul_flame_blue_fireball"
+            },
+            "scripts": {
+                "scale": "0.5",
+                "animate": ["billboard", "trail_controller"]
+            },
+            "render_controllers": ["controller.render.moon.petal_blade"]
+        }
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "format_version": "1.21.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.moon.heal_blossom",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "blossom",
+                    "pivot": [0, 8, 0],
+                    "cubes": [
+                        {
+                            "origin": [-7, 0.1, -7],
+                            "size": [14, 0.0, 14],
+                            "uv": {
+                                "up": {
+                                    "uv": [15, 1],
+                                    "uv_size": [-14, 14],
+                                    "material_instance": "base"
+                                },
+                                "down": {
+                                    "uv": [15, 1],
+                                    "uv_size": [-14, 14],
+                                    "material_instance": "base"
+                                }
+                            }
+                        },
+                        {
+                            "origin": [-16, 0.3, -8],
+                            "size": [16, 0.0, 16],
+                            "pivot": [0, 0, -8],
+                            "rotation": [0, 0, 22.5],
+                            "uv": {
+                                "up": {
+                                    "uv": [0, 0],
+                                    "uv_size": [16, 16],
+                                    "uv_rotation": 270
+                                },
+                                "down": {
+                                    "uv": [0, 16],
+                                    "uv_size": [16, -16],
+                                    "uv_rotation": 90
+                                }
+                            }
+                        },
+                        {
+                            "origin": [0, 0.3, -8],
+                            "size": [16, 0.0, 16],
+                            "pivot": [0, 0, -8],
+                            "rotation": [0, 0, -22.5],
+                            "uv": {
+                                "up": {
+                                    "uv": [0, 0],
+                                    "uv_size": [16, 16],
+                                    "uv_rotation": 90
+                                },
+                                "down": {
+                                    "uv": [0, 16],
+                                    "uv_size": [16, -16],
+                                    "uv_rotation": 270
+                                }
+                            }
+                        },
+                        {
+                            "origin": [-8, 0.3, 0],
+                            "size": [16, 0.0, 16],
+                            "pivot": [8, 0, 0],
+                            "rotation": [22.5, 0, 0],
+                            "uv": {
+                                "up": {
+                                    "uv": [0, 0],
+                                    "uv_size": [16, 16]
+                                },
+                                "down": {
+                                    "uv": [0, 16],
+                                    "uv_size": [16, -16]
+                                }
+                            }
+                        },
+                        {
+                            "origin": [-8, 0.3, -16],
+                            "size": [16, 0.0, 16],
+                            "pivot": [8, 0, 0],
+                            "rotation": [-22.5, 0, 0],
+                            "uv": {
+                                "up": {
+                                    "uv": [16, 16],
+                                    "uv_size": [-16, -16]
+                                },
+                                "down": {
+                                    "uv": [16, 0],
+                                    "uv_size": [-16, 16]
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

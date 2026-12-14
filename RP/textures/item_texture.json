@@ -1,0 +1,19 @@
+{
+    "resource_pack_name": "moon",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "moon:ancient_anima": { "textures": "textures/items/moon/ancient_anima" },
+        "moon:blazing_eye": { "textures": "textures/items/moon/blazing_eye" },
+        "moon:brimstone_nectar": { "textures": "textures/items/moon/brimstone_nectar" },
+        "moon:charged_ender_pearl": { "textures": "textures/items/moon/charged_ender_pearl" },
+        "moon:crystal_fruit": { "textures": "textures/items/moon/crystal_fruit" },
+        "moon:earthdive_spear": { "textures": "textures/items/moon/earthdive_spear" },
+        "moon:mob_ward": { "textures": "textures/items/moon/mob_ward" },
+        "moon:monolith": { "textures": "textures/items/moon/monolith" },
+        "moon:obsidian_heart": { "textures": "textures/items/moon/obsidian_heart" },
+        "moon:soul_star": { "textures": "textures/items/moon/soul_star" },
+        "moon:void_thorn": { "textures": "textures/items/moon/void_thorn" },
+        "moon:vine_wall": { "textures": "textures/blocks/moon/vine_wall" },
+        "moon:void_lily": { "textures": "textures/blocks/moon/void_lily" }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:ancient_anima",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:icon": "moon:ancient_anima",
+            "minecraft:hover_text_color": "aqua"
+        }
+    }
+}

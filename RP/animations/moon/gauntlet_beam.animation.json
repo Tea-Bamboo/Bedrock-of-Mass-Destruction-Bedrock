@@ -1,0 +1,25 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.moon.gauntlet.beam": {
+            "loop": true,
+            "bones": {
+                "beam_yaw": {
+                    "rotation": [0, "180 - math.atan2(query.mod.moon_gauntlet_beam_x, query.mod.moon_gauntlet_beam_z) - query.body_y_rotation", 0]
+                },
+                "beam_pitch": {
+                    "rotation": ["-math.acos(math.clamp(query.mod.moon_gauntlet_beam_y, -1, 1))", 0, 0]
+                },
+                "beam_spin": {
+                    "rotation": [0, "query.life_time * -85.943669", 0]
+                },
+                "beam_body": {
+                    "scale": [1, "query.mod.moon_gauntlet_beam_len", 1]
+                },
+                "beam_cap": {
+                    "position": [0, "query.mod.moon_gauntlet_beam_len * 16", 0]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,274 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "moon:gauntlet",
+            "spawn_category": "monster",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {
+            "moon:dormant": {
+                "minecraft:physics": {
+                    "has_gravity": false,
+                    "has_collision": false
+                },
+                "minecraft:pushable": {
+                    "is_pushable": false,
+                    "is_pushable_by_piston": false
+                }
+            },
+            "moon:active": {
+                "minecraft:physics": {
+                    "has_gravity": false
+                },
+                "minecraft:pushable": {
+                    "is_pushable": false,
+                    "is_pushable_by_piston": false
+                },
+                "minecraft:behavior.nearest_attackable_target": {
+                    "priority": 2,
+                    "must_see": true,
+                    "must_see_forget_duration": 10.0,
+                    "entity_types": [
+                        {
+                            "filters": {
+                                "test": "is_family",
+                                "subject": "other",
+                                "value": "player"
+                            },
+                            "max_dist": 48
+                        }
+                    ]
+                }
+            },
+            "moon:open_hand": {
+                "minecraft:collision_box": {
+                    "width": 2.0,
+                    "height": 4.0
+                },
+                "minecraft:custom_hit_test": {
+                    "hitboxes": [
+                        {
+                            "width": 3.66,
+                            "height": 2.68,
+                            "pivot": [
+                                0,
+                                1.31,
+                                0
+                            ]
+                        },
+                        {
+                            "width": 2.14,
+                            "height": 1.59,
+                            "pivot": [
+                                0,
+                                1.615,
+                                0
+                            ]
+                        },
+                        {
+                            "width": 5.62,
+                            "height": 3.99,
+                            "pivot": [
+                                0,
+                                2.215,
+                                0
+                            ]
+                        },
+                        {
+                            "width": 3.94,
+                            "height": 2.83,
+                            "pivot": [
+                                0,
+                                1.685,
+                                0
+                            ]
+                        },
+                        {
+                            "width": 4.67,
+                            "height": 2.99,
+                            "pivot": [
+                                0,
+                                2.105,
+                                0
+                            ]
+                        }
+                    ]
+                }
+            },
+            "moon:fist": {
+                "minecraft:collision_box": {
+                    "width": 2.0,
+                    "height": 2.0
+                },
+                "minecraft:custom_hit_test": {
+                    "hitboxes": [
+                        {
+                            "width": 3.21,
+                            "height": 2.5,
+                            "pivot": [
+                                0,
+                                1.0,
+                                0
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "components": {
+            "minecraft:type_family": {
+                "family": [
+                    "moon_gauntlet",
+                    "bosses",
+                    "mob"
+                ]
+            },
+            "minecraft:health": {
+                "value": 250,
+                "max": 250
+            },
+            "minecraft:follow_range": {
+                "value": 48,
+                "max": 48
+            },
+            "minecraft:knockback_resistance": {
+                "value": 1.0
+            },
+            "minecraft:collision_box": {
+                "width": 2.0,
+                "height": 4.0
+            },
+            "minecraft:custom_hit_test": {
+                "hitboxes": [
+                    {
+                        "width": 3.66,
+                        "height": 2.68,
+                        "pivot": [
+                            0,
+                            1.31,
+                            0
+                        ]
+                    },
+                    {
+                        "width": 2.14,
+                        "height": 1.59,
+                        "pivot": [
+                            0,
+                            1.615,
+                            0
+                        ]
+                    },
+                    {
+                        "width": 5.62,
+                        "height": 3.99,
+                        "pivot": [
+                            0,
+                            2.215,
+                            0
+                        ]
+                    },
+                    {
+                        "width": 3.94,
+                        "height": 2.83,
+                        "pivot": [
+                            0,
+                            1.685,
+                            0
+                        ]
+                    },
+                    {
+                        "width": 4.67,
+                        "height": 2.99,
+                        "pivot": [
+                            0,
+                            2.105,
+                            0
+                        ]
+                    }
+                ]
+            },
+            "minecraft:physics": {
+                "has_gravity": false,
+                "has_collision": false
+            },
+            "minecraft:body_rotation_always_follows_head": {},
+            "minecraft:fire_immune": {},
+            "minecraft:damage_sensor": {
+                "triggers": [
+                    {
+                        "cause": "fall",
+                        "deals_damage": "no"
+                    },
+                    {
+                        "cause": "suffocation",
+                        "deals_damage": "no"
+                    }
+                ]
+            },
+            "minecraft:breathable": {
+                "total_supply": 15,
+                "suffocate_time": 0
+            },
+            "minecraft:boss": {
+                "name": "entity.moon:gauntlet.name",
+                "hud_range": 80,
+                "should_darken_sky": false
+            },
+            "minecraft:ambient_sound_interval": {
+                "value": 4.0,
+                "range": 4.0,
+                "event_name": "ambient"
+            },
+            "minecraft:nameable": {},
+            "minecraft:persistent": {}
+        },
+        "events": {
+            "minecraft:entity_spawned": {
+                "add": {
+                    "component_groups": [
+                        "moon:dormant"
+                    ]
+                }
+            },
+            "moon:activate": {
+                "remove": {
+                    "component_groups": [
+                        "moon:dormant"
+                    ]
+                },
+                "add": {
+                    "component_groups": [
+                        "moon:active"
+                    ]
+                }
+            },
+            "moon:fist": {
+                "remove": {
+                    "component_groups": [
+                        "moon:open_hand"
+                    ]
+                },
+                "add": {
+                    "component_groups": [
+                        "moon:fist"
+                    ]
+                }
+            },
+            "moon:open_hand": {
+                "remove": {
+                    "component_groups": [
+                        "moon:fist"
+                    ]
+                },
+                "add": {
+                    "component_groups": [
+                        "moon:open_hand"
+                    ]
+                }
+            }
+        }
+    }
+}

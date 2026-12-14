@@ -1,0 +1,49 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:crystal_fruit",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:max_stack_size": 64,
+            "netease:customtips": {
+                "value": "§b%name%\n§8获得短暂的生命恢复和抗性提升效果"
+            },
+            "netease:fire_resistant": {
+                "value": true
+            },
+            "minecraft:tags": {
+                "tags": [
+                    "minecraft:is_food"
+                ]
+            },
+            "minecraft:use_duration": 32,
+            "minecraft:food": {
+                "nutrition": 4,
+                "saturation_modifier": "supernatural",
+                "can_always_eat": true,
+                "effects": [
+                    {
+                        "name": "regeneration",
+                        "chance": 1.0,
+                        "duration": 15,
+                        "amplifier": 1
+                    },
+                    {
+                        "name": "instant_health",
+                        "chance": 1.0,
+                        "duration": 1,
+                        "amplifier": 0
+                    },
+                    {
+                        "name": "resistance",
+                        "chance": 1.0,
+                        "duration": 30,
+                        "amplifier": 0
+                    }
+                ]
+            }
+        }
+    }
+}

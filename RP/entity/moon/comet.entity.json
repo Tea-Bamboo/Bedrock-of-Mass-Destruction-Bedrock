@@ -1,0 +1,29 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:comet",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/moon/comet"
+            },
+            "geometry": {
+                "default": "geometry.moon.comet"
+            },
+            "animations": {
+                "spin": "animation.moon.spore_ball.spin",
+                "trail_controller": "controller.animation.moon.spore_ball"
+            },
+            "particle_effects": {
+                "trail": "moon:disappearing_swirl_comet_trail"
+            },
+            "scripts": {
+                "initialize": ["variable.impact_time = -1.0;", "variable.impact_ticks = 0.0;"],
+                "animate": ["spin", "trail_controller"]
+            },
+            "render_controllers": ["controller.render.moon.petal_blade"]
+        }
+    }
+}

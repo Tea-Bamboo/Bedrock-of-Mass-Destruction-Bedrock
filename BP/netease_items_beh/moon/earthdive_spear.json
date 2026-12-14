@@ -1,0 +1,22 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:earthdive_spear",
+            "category": "Items",
+            "custom_item_type": "ranged_weapon"
+        },
+        "components": {
+            "minecraft:max_stack_size": 1,
+            "minecraft:max_damage": 250,
+            "minecraft:use_duration": 72000,
+            "minecraft:hand_equipped": true,
+            "netease:fire_resistant": {
+                "value": true
+            },
+            "netease:customtips": {
+                "value": "%name%\n§8获得可穿过固体方块的短距离传送能力"
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:gauntlet_blackstone",
+            "menu_category": {
+                "category": "none"
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 50
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 1200
+            },
+            "tag:minecraft:is_pickaxe_item_destructible": {},
+            "tag:minecraft:diamond_tier_destructible": {},
+            "minecraft:loot": "loot_tables/empty.json",
+            "minecraft:map_color": "#191919",
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:gauntlet_blackstone",
+                    "render_method": "opaque"
+                }
+            },
+            "netease:block_entity": {
+                "tick": true
+            }
+        }
+    }
+}

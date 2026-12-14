@@ -1,0 +1,94 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:monolith_block",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "moon:part": ["lower", "upper"],
+                "moon:facing": ["north", "east", "south", "west"]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 10
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 1200
+            },
+            "tag:minecraft:is_pickaxe_item_destructible": {},
+            "tag:minecraft:diamond_tier_destructible": {},
+            "minecraft:movable": {
+                "movement_type": "immovable"
+            },
+            "minecraft:loot": "loot_tables/empty.json",
+            "minecraft:map_color": "#191919",
+            "minecraft:light_emission": 4,
+            "minecraft:light_dampening": 0,
+            "minecraft:collision_box": {
+                "origin": [-6.5, 0, -4.5],
+                "size": [13, 16, 9]
+            },
+            "minecraft:selection_box": {
+                "origin": [-6.5, 0, -4.5],
+                "size": [13, 16, 9]
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.moon.monolith_block",
+                "bone_visibility": {
+                    "lower": "q.block_state('moon:part') == 'lower'",
+                    "upper": "q.block_state('moon:part') == 'upper'"
+                }
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:monolith",
+                    "render_method": "opaque"
+                }
+            },
+            "netease:block_entity": {
+                "tick": true
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            },
+            "netease:custom_tips": {
+                "value": "%name%\n§8使周围一切爆炸威力提高30%\n§8激化范围：64格，无法叠加"
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('moon:part') == 'lower'",
+                "components": {
+                    "minecraft:loot": "loot_tables/moon/blocks/monolith_block.json"
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, -90, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 180, 0]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:facing') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [0, 90, 0]
+                    }
+                }
+            }
+        ]
+    }
+}

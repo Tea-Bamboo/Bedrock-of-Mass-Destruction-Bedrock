@@ -1,0 +1,44 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:lich",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/moon/lich"
+            },
+            "geometry": {
+                "default": "geometry.moon.lich"
+            },
+            "animations": {
+                "idle": "animation.moon.lich.idle",
+                "float": "animation.moon.lich.float",
+                "skull_float": "animation.moon.lich.skull_float",
+                "book_idle": "animation.moon.lich.book_idle",
+                "summon_fireball": "animation.moon.lich.summon_fireball",
+                "summon_missiles": "animation.moon.lich.summon_missiles",
+                "summon_minions": "animation.moon.lich.summon_minions",
+                "rage_mode": "animation.moon.lich.rage_mode",
+                "teleport": "animation.moon.lich.teleport",
+                "teleporting": "animation.moon.lich.teleporting",
+                "unteleport": "animation.moon.lich.unteleport",
+                "code": "animation.moon.lich.code",
+                "controller": "controller.animation.moon.lich"
+            },
+            "scripts": {
+                "initialize": ["variable.anim_seq = 0;", "variable.body_pitch = 30.0;", "variable.head_pitch = 0.0;"],
+                "pre_animation": [
+                    "variable.body_pitch = 30.0 - math.atan2(query.vertical_speed, query.ground_speed) / 6.0;",
+                    "variable.head_pitch = query.target_x_rotation;"
+                ],
+                "animate": ["controller", "float", "skull_float", "book_idle", "code"]
+            },
+            "render_controllers": [
+                "controller.render.moon.lich",
+                "controller.render.moon.lich_glow"
+            ]
+        }
+    }
+}

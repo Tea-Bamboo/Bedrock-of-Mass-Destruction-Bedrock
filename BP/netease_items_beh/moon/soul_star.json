@@ -1,0 +1,15 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:soul_star",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:max_stack_size": 64,
+            "netease:customtips": {
+                "value": "%name%\n§8它将引你至何方？"
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "format_version":  2,
+    "header":  {
+                   "description":  "Bosses of Mass Destruction 的 1:1 移植",
+                   "name":  "祸乱鬼魅",
+                   "uuid":  "4ce704f8-1434-49bd-943e-5b80b160875f",
+                   "version":  [
+                                   0,
+                                   0,
+                                   1
+                               ],
+                   "min_engine_version":  [
+                                              1,
+                                              20,
+                                              0
+                                          ]
+               },
+    "modules":  [
+                    {
+                        "description":  "Bosses of Mass Destruction 的 1:1 移植",
+                        "type":  "data",
+                        "uuid":  "f998c2ef-0501-4578-9714-3ed9f9e1d634",
+                        "version":  [
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                    }
+                ]
+}

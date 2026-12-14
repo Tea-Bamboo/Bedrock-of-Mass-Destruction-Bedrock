@@ -1,0 +1,69 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "moon:lich",
+            "spawn_category": "monster",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "components": {
+            "minecraft:type_family": {
+                "family": ["moon_lich", "bosses", "mob"]
+            },
+            "minecraft:health": {
+                "value": 300,
+                "max": 300
+            },
+            "minecraft:follow_range": {
+                "value": 64,
+                "max": 64
+            },
+            "minecraft:knockback_resistance": {
+                "value": 1.0
+            },
+            "minecraft:collision_box": {
+                "width": 1.8,
+                "height": 3.0
+            },
+            "minecraft:physics": {
+                "has_gravity": false
+            },
+            "minecraft:body_rotation_always_follows_head": {},
+            "minecraft:damage_sensor": {
+                "triggers": [
+                    {
+                        "cause": "fall",
+                        "deals_damage": "no"
+                    }
+                ]
+            },
+            "minecraft:boss": {
+                "name": "entity.moon:lich.name",
+                "hud_range": 80,
+                "should_darken_sky": false
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/moon/entities/lich.json"
+            },
+            "minecraft:nameable": {},
+            "minecraft:persistent": {},
+            "minecraft:behavior.nearest_attackable_target": {
+                "priority": 2,
+                "must_see": true,
+                "must_see_forget_duration": 10.0,
+                "entity_types": [
+                    {
+                        "filters": {
+                            "test": "is_family",
+                            "subject": "other",
+                            "value": "player"
+                        },
+                        "max_dist": 64
+                    }
+                ]
+            }
+        }
+    }
+}

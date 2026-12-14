@@ -1,0 +1,54 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.moon.gauntlet": {
+            "arrays": {
+                "textures": {
+                    "Array.skins": ["Texture.default", "Texture.hurt"]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [{ "*": "Material.default" }],
+            "textures": ["Array.skins[query.mod.moon_gauntlet_hurt]"],
+            "overlay_color": {
+                "r": "variable.death_white > 0 && query.mod.moon_gauntlet_hurt == 0 ? 1.0 : this",
+                "g": "variable.death_white > 0 && query.mod.moon_gauntlet_hurt == 0 ? 1.0 : this",
+                "b": "variable.death_white > 0 && query.mod.moon_gauntlet_hurt == 0 ? 1.0 : this",
+                "a": "variable.death_white > 0 && query.mod.moon_gauntlet_hurt == 0 ? variable.death_white : this"
+            }
+        },
+        "controller.render.moon.gauntlet_energy": {
+            "geometry": "Geometry.energy",
+            "materials": [{ "*": "Material.energy" }],
+            "textures": ["Texture.energy"],
+            "uv_anim": {
+                "offset": ["query.life_time * 0.2", "query.life_time * 0.2"],
+                "scale": [1.0, 1.0]
+            },
+            "light_color_multiplier": "query.mod.moon_gauntlet_energy",
+            "ignore_lighting": true
+        },
+        "controller.render.moon.gauntlet_beam": {
+            "geometry": "Geometry.beam",
+            "materials": [{ "*": "Material.beam" }],
+            "textures": ["Texture.beam"],
+            "uv_anim": {
+                "offset": [0.0, "-1.0 - math.mod(query.life_time * 20.0, 1.0)"],
+                "scale": [1.0, "query.mod.moon_gauntlet_beam_len * 2.5"]
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": { "r": 0.0, "g": 0.0, "b": 0.0, "a": 0.0 }
+        },
+        "controller.render.moon.gauntlet_beam_cap": {
+            "geometry": "Geometry.beam_cap",
+            "materials": [{ "*": "Material.beam" }],
+            "textures": ["Texture.beam"],
+            "uv_anim": {
+                "offset": [0.0, "math.mod(math.floor(query.life_time * 20.0), 2) == 0 ? 0.5 : 0.0"],
+                "scale": [1.0, 1.0]
+            },
+            "ignore_lighting": true,
+            "is_hurt_color": { "r": 0.0, "g": 0.0, "b": 0.0, "a": 0.0 }
+        }
+    }
+}

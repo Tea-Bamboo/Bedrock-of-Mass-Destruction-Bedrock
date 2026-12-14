@@ -1,0 +1,63 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:chiseled_stone_altar",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "moon:lit": [false, true]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": false,
+            "minecraft:destructible_by_explosion": false,
+            "minecraft:movable": {
+                "movement_type": "immovable"
+            },
+            "minecraft:light_emission": 0,
+            "minecraft:map_color": "#707070",
+            "minecraft:geometry": "minecraft:geometry.full_block",
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:chiseled_stone_bricks",
+                    "render_method": "opaque"
+                },
+                "up": {
+                    "texture": "moon:chiseled_stone_altar",
+                    "render_method": "opaque"
+                },
+                "down": {
+                    "texture": "moon:chiseled_stone_altar",
+                    "render_method": "opaque"
+                }
+            },
+            "netease:block_entity": {
+                "tick": true
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('moon:lit')",
+                "components": {
+                    "minecraft:light_emission": 11,
+                    "minecraft:material_instances": {
+                        "*": {
+                            "texture": "moon:dark_chiseled_stone_bricks",
+                            "render_method": "opaque"
+                        },
+                        "up": {
+                            "texture": "moon:chiseled_stone_altar_lit",
+                            "render_method": "opaque"
+                        },
+                        "down": {
+                            "texture": "moon:chiseled_stone_altar_lit",
+                            "render_method": "opaque"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

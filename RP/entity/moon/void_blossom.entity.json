@@ -1,0 +1,42 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:void_blossom",
+            "materials": {
+                "default": "entity_alphatest_one_sided"
+            },
+            "textures": {
+                "default": "textures/entity/moon/void_blossom"
+            },
+            "geometry": {
+                "default": "geometry.moon.void_blossom"
+            },
+            "animations": {
+                "idle": "animation.moon.void_blossom.idle",
+                "spike": "animation.moon.void_blossom.spike",
+                "spike_wave": "animation.moon.void_blossom.spike_wave",
+                "spore": "animation.moon.void_blossom.spore",
+                "leaf_blade": "animation.moon.void_blossom.leaf_blade",
+                "blossom": "animation.moon.void_blossom.blossom",
+                "death": "animation.moon.void_blossom.death",
+                "spawn": "animation.moon.void_blossom.spawn",
+                "controller": "controller.animation.moon.void_blossom",
+                "thorns_yaw": "animation.moon.void_blossom.thorns_yaw",
+                "death_upright": "animation.moon.obsidilith.death_upright"
+            },
+            "scripts": {
+                "initialize": ["variable.anim_seq = 0;", "variable.death_start = -1.0;", "variable.death_ticks = 0.0;"],
+                "pre_animation": [
+                    "variable.death_start = (query.mark_variant == 1 && variable.death_start < 0) ? query.life_time : variable.death_start;",
+                    "variable.death_ticks = variable.death_start < 0 ? 0 : (query.life_time - variable.death_start) * 20;"
+                ],
+                "animate": ["controller", "thorns_yaw", { "death_upright": "!query.is_alive" }]
+            },
+            "render_controllers": [
+                "controller.render.moon.void_blossom",
+                "controller.render.moon.void_blossom_glow"
+            ]
+        }
+    }
+}

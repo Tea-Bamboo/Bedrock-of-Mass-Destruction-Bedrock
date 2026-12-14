@@ -1,0 +1,260 @@
+{
+    "format_version": "1.21.130",
+    "minecraft:block": {
+        "description": {
+            "identifier": "moon:vine_wall",
+            "menu_category": {
+                "category": "none"
+            },
+            "states": {
+                "moon:north": [false, true],
+                "moon:east": [false, true],
+                "moon:south": [false, true],
+                "moon:west": [false, true]
+            }
+        },
+        "components": {
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 2.0
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 6.0
+            },
+            "minecraft:loot": "loot_tables/empty.json",
+            "minecraft:map_color": "#007C00",
+            "minecraft:light_dampening": 0,
+            "minecraft:collision_box": {
+                "origin": [-1, 0, -1],
+                "size": [2, 16, 2]
+            },
+            "minecraft:selection_box": {
+                "origin": [-1, 0, -1],
+                "size": [2, 16, 2]
+            },
+            "minecraft:geometry": {
+                "identifier": "geometry.moon.vine_wall",
+                "bone_visibility": {
+                    "post": "!q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                    "cap_n": "q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                    "side_n": "q.block_state('moon:north')",
+                    "cap_e": "!q.block_state('moon:north') && q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                    "side_e": "q.block_state('moon:east')",
+                    "cap_s": "!q.block_state('moon:north') && !q.block_state('moon:east') && q.block_state('moon:south') && !q.block_state('moon:west')",
+                    "side_s": "q.block_state('moon:south')",
+                    "cap_w": "!q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && q.block_state('moon:west')",
+                    "side_w": "q.block_state('moon:west')"
+                }
+            },
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "moon:vine_wall",
+                    "render_method": "alpha_test_single_sided",
+                    "ambient_occlusion": false
+                }
+            },
+            "netease:block_entity": {
+                "tick": false
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            }
+        },
+        "permutations": [
+            {
+                "condition": "!q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [9, 16, 2]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [9, 16, 2]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && !q.block_state('moon:east') && q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [2, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [2, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && !q.block_state('moon:east') && q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [9, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -1],
+                        "size": [9, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [9, 16, 2]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [9, 16, 2]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && q.block_state('moon:east') && !q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [16, 16, 2]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [16, 16, 2]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && q.block_state('moon:east') && q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [9, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [9, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "!q.block_state('moon:north') && q.block_state('moon:east') && q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [16, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -1],
+                        "size": [16, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [2, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [2, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && !q.block_state('moon:east') && !q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [9, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [9, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && !q.block_state('moon:east') && q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [2, 16, 16]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [2, 16, 16]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && !q.block_state('moon:east') && q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [9, 16, 16]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-1, 0, -8],
+                        "size": [9, 16, 16]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && q.block_state('moon:east') && !q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [9, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [9, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && q.block_state('moon:east') && !q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [16, 16, 9]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [16, 16, 9]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && q.block_state('moon:east') && q.block_state('moon:south') && !q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [9, 16, 16]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [9, 16, 16]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('moon:north') && q.block_state('moon:east') && q.block_state('moon:south') && q.block_state('moon:west')",
+                "components": {
+                    "minecraft:collision_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [16, 16, 16]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [-8, 0, -8],
+                        "size": [16, 16, 16]
+                    }
+                }
+            }
+        ]
+    }
+}

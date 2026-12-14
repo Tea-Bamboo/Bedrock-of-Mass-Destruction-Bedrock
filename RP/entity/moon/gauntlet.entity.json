@@ -1,0 +1,55 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:gauntlet",
+            "materials": {
+                "default": "entity_alphatest_one_sided",
+                "energy": "charged_creeper",
+                "beam": "moon_beam"
+            },
+            "textures": {
+                "default": "textures/entity/moon/gauntlet",
+                "hurt": "textures/entity/moon/gauntlet_hurt",
+                "energy": "textures/entity/moon/gauntlet_energy",
+                "beam": "textures/entity/moon/gauntlet_beam_red"
+            },
+            "geometry": {
+                "default": "geometry.moon.gauntlet",
+                "energy": "geometry.moon.gauntlet_energy",
+                "beam": "geometry.moon.gauntlet_beam",
+                "beam_cap": "geometry.moon.gauntlet_beam_cap"
+            },
+            "animations": {
+                "idle": "animation.moon.gauntlet.idle",
+                "punch_start": "animation.moon.gauntlet.punch_start",
+                "punch_loop": "animation.moon.gauntlet.punch_loop",
+                "punch_stop": "animation.moon.gauntlet.punch_stop",
+                "laser_eye_start": "animation.moon.gauntlet.laser_eye_start",
+                "laser_eye_loop": "animation.moon.gauntlet.laser_eye_loop",
+                "laser_eye_stop": "animation.moon.gauntlet.laser_eye_stop",
+                "swirl_punch": "animation.moon.gauntlet.swirl_punch",
+                "cast": "animation.moon.gauntlet.cast",
+                "death": "animation.moon.gauntlet.death",
+                "code": "animation.moon.gauntlet.code",
+                "beam": "animation.moon.gauntlet.beam",
+                "controller": "controller.animation.moon.gauntlet"
+            },
+            "scripts": {
+                "initialize": ["variable.anim_seq = 0;", "variable.death_start = -1.0;", "variable.death_ticks = 0.0;", "variable.death_white = 0.0;"],
+                "pre_animation": [
+                    "variable.death_start = (query.mark_variant == 1 && variable.death_start < 0) ? query.life_time : variable.death_start;",
+                    "variable.death_ticks = variable.death_start < 0 ? 0 : (query.life_time - variable.death_start) * 20;",
+                    "variable.death_white = variable.death_start < 0 ? 0 : math.floor(math.clamp(math.sin(variable.death_ticks * 57.29578) * 0.1 + variable.death_ticks / 50 * 0.9, 0, 1) * 15) / 15 * 0.75;"
+                ],
+                "animate": ["controller", "code", { "beam": "query.mod.moon_gauntlet_beam_len > 0" }]
+            },
+            "render_controllers": [
+                "controller.render.moon.gauntlet",
+                { "controller.render.moon.gauntlet_energy": "query.mod.moon_gauntlet_energy > 0" },
+                { "controller.render.moon.gauntlet_beam": "query.mod.moon_gauntlet_beam_len > 0" },
+                { "controller.render.moon.gauntlet_beam_cap": "query.mod.moon_gauntlet_beam_len > 0" }
+            ]
+        }
+    }
+}

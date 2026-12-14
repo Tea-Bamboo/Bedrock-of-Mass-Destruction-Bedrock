@@ -1,0 +1,19 @@
+{
+  "namespace": "hud",
+
+  // 原版血条格子末尾插入本模组自绘血条 (默认隐藏, 由 BossBarClient 按 Boss 名显示).
+  // modifications 在各资源包合并时逐个执行, 与同样改这个格子的模组 (如 HC-Settings) 共存
+  "boss_health_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "moon_bar@moon_boss_bar.bar": {}
+          }
+        ]
+      }
+    ]
+  }
+}

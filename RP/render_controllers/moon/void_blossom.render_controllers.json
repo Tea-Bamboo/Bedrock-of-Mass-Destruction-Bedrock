@@ -1,0 +1,105 @@
+{
+    "format_version": "1.10.0",
+    "render_controllers": {
+        "controller.render.moon.void_blossom": {
+            "geometry": "Geometry.default",
+            "materials": [
+                { "*": "Material.default" }
+            ],
+            "textures": ["Texture.default"],
+            "part_visibility": [
+                { "FlowerCenter": false },
+                { "Spike21": false },
+                { "Spike27": false },
+                { "Spike26": false },
+                { "Spike20": false },
+                { "Spike19": false },
+                { "Spike25": false },
+                { "Spike18": false },
+                { "Spike14": false },
+                { "Spike17": false },
+                { "Spike23": false },
+                { "Spike16": false },
+                { "Spike15": false },
+                { "Spike13": false },
+                { "Spike24": false },
+                { "Spike22": false },
+                { "Spike": false },
+                { "Spike2": false },
+                { "Spike3": false },
+                { "Spike4": false },
+                { "Spike9": false },
+                { "Spike10": false },
+                { "Spike11": false },
+                { "Spike12": false },
+                { "Spike5": false },
+                { "Spike6": false },
+                { "Spike7": false },
+                { "Spike8": false }
+            ],
+            "is_hurt_color": {
+                "r": 1.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": "query.is_alive && query.mark_variant != 1 ? 0.5 : 0.0"
+            },
+            "overlay_color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": "math.clamp((variable.death_ticks / 70 - 0.5) / 0.5, 0, 1) * 0.5"
+            }
+        },
+        "controller.render.moon.void_blossom_glow": {
+            "geometry": "Geometry.default",
+            "materials": [
+                { "*": "Material.default" }
+            ],
+            "textures": ["Texture.default"],
+            "part_visibility": [
+                { "*": false },
+                { "FlowerCenter": true },
+                { "Spike21": true },
+                { "Spike27": true },
+                { "Spike26": true },
+                { "Spike20": true },
+                { "Spike19": true },
+                { "Spike25": true },
+                { "Spike18": true },
+                { "Spike14": true },
+                { "Spike17": true },
+                { "Spike23": true },
+                { "Spike16": true },
+                { "Spike15": true },
+                { "Spike13": true },
+                { "Spike24": true },
+                { "Spike22": true },
+                { "Spike": true },
+                { "Spike2": true },
+                { "Spike3": true },
+                { "Spike4": true },
+                { "Spike9": true },
+                { "Spike10": true },
+                { "Spike11": true },
+                { "Spike12": true },
+                { "Spike5": true },
+                { "Spike6": true },
+                { "Spike7": true },
+                { "Spike8": true }
+            ],
+            "ignore_lighting": true,
+            "is_hurt_color": {
+                "r": 1.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": "query.is_alive && query.mark_variant != 1 ? 0.5 : 0.0"
+            },
+            "overlay_color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": "math.clamp((variable.death_ticks / 70 - 0.5) / 0.5, 0, 1) * 0.5"
+            }
+        }
+    }
+}

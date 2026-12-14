@@ -1,0 +1,36 @@
+{
+    "format_version": "1.21.40",
+    "moon:obsidilith_end_frame": {
+        "sound": "glass"
+    },
+    "moon:obsidilith_rune": {
+        "sound": "stone"
+    },
+    "moon:void_blossom_block": {
+        "sound": "stone"
+    },
+    "moon:void_lily": {
+        "sound": "grass"
+    },
+    "moon:void_blossom": {
+        "sound": "spore_blossom"
+    },
+    "moon:vine_wall": {
+        "sound": "wood"
+    },
+    "moon:chiseled_stone_altar": {
+        "sound": "stone"
+    },
+    "moon:gauntlet_blackstone": {
+        "sound": "stone"
+    },
+    "moon:sealed_blackstone": {
+        "sound": "stone"
+    },
+    "moon:mob_ward": {
+        "sound": "stone"
+    },
+    "moon:monolith_block": {
+        "sound": "stone"
+    }
+}

@@ -1,0 +1,477 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.moon.lich": {
+            "initial_state": "idle",
+            "states": {
+                "idle": {
+                    "animations": [
+                        "idle"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        }
+                    ]
+                },
+                "teleporting": {
+                    "animations": [
+                        "teleporting"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        }
+                    ]
+                },
+                "summon_fireball_a": {
+                    "animations": [
+                        "summon_fireball"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "summon_fireball_b": {
+                    "animations": [
+                        "summon_fireball"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "summon_missiles_a": {
+                    "animations": [
+                        "summon_missiles"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "summon_missiles_b": {
+                    "animations": [
+                        "summon_missiles"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "summon_minions_a": {
+                    "animations": [
+                        "summon_minions"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "summon_minions_b": {
+                    "animations": [
+                        "summon_minions"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "rage_mode_a": {
+                    "animations": [
+                        "rage_mode"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "rage_mode_b": {
+                    "animations": [
+                        "rage_mode"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "teleport_a": {
+                    "animations": [
+                        "teleport"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "teleporting": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "teleport_b": {
+                    "animations": [
+                        "teleport"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "teleporting": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "unteleport_a": {
+                    "animations": [
+                        "unteleport"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_b": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "unteleport_b": {
+                    "animations": [
+                        "unteleport"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_lich_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "summon_fireball_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 1"
+                        },
+                        {
+                            "summon_missiles_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 2"
+                        },
+                        {
+                            "summon_minions_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 3"
+                        },
+                        {
+                            "rage_mode_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 4"
+                        },
+                        {
+                            "teleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 5"
+                        },
+                        {
+                            "unteleport_a": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 6"
+                        },
+                        {
+                            "idle": "query.mod.moon_lich_anim_seq != variable.anim_seq && query.mod.moon_lich_anim == 7"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

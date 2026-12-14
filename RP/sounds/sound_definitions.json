@@ -1,0 +1,338 @@
+{
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "moon.comet_shoot": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/comet_shoot"
+            ],
+            "subtitle": "subtitles.moon.comet_shoot"
+        },
+        "moon.comet_prepare": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/comet_prepare"
+            ],
+            "subtitle": "subtitles.moon.comet_prepare"
+        },
+        "moon.missile_shoot": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/missile_shoot"
+            ],
+            "subtitle": "subtitles.moon.missile_shoot"
+        },
+        "moon.missile_prepare": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/missile_prepare"
+            ],
+            "subtitle": "subtitles.moon.missile_prepare"
+        },
+        "moon.teleport_prepare": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/teleport_prepare"
+            ],
+            "subtitle": "subtitles.moon.teleport_prepare"
+        },
+        "moon.minion_rune": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/minion_rune"
+            ],
+            "subtitle": "subtitles.moon.minion_rune"
+        },
+        "moon.minion_summon": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/minion_summon"
+            ],
+            "subtitle": "subtitles.moon.minion_summon"
+        },
+        "moon.rage_prepare": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/rage_prepare"
+            ],
+            "subtitle": "subtitles.moon.rage_prepare"
+        },
+        "moon.obsidilith_burst": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/obsidilith_burst"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_burst"
+        },
+        "moon.wave_indicator": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/wave_indicator"
+            ],
+            "subtitle": "subtitles.moon.wave_indicator"
+        },
+        "moon.spike_indicator": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/spike_indicator"
+            ],
+            "subtitle": "subtitles.moon.spike_indicator"
+        },
+        "moon.spike": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/spike"
+            ],
+            "subtitle": "subtitles.moon.spike"
+        },
+        "moon.obsidilith_prepare_attack": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/obsidilith_prepare_attack"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_prepare_attack"
+        },
+        "moon.energy_shield": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/energy_shield"
+            ],
+            "subtitle": "subtitles.moon.energy_shield"
+        },
+        "moon.gauntlet_clink": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/mob/blaze/hit1",
+                "sounds/mob/blaze/hit2",
+                "sounds/mob/blaze/hit3",
+                "sounds/mob/blaze/hit4"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_clink"
+        },
+        "moon.gauntlet_idle": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/gauntlet_idle"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_idle"
+        },
+        "moon.gauntlet_hurt": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/gauntlet_hurt"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_hurt"
+        },
+        "moon.gauntlet_cast": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/gauntlet_cast"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_cast"
+        },
+        "moon.gauntlet_spin_punch": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/gauntlet_spin_punch"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_spin_punch"
+        },
+        "moon.gauntlet_laser_charge": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/gauntlet_laser_charge"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_laser_charge"
+        },
+        "moon.gauntlet_death": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/gauntlet_death"
+            ],
+            "subtitle": "subtitles.moon.gauntlet_death"
+        },
+        "moon.lich_hurt": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/wither_skeleton/hurt1",
+                "sounds/mob/wither_skeleton/hurt2",
+                "sounds/mob/wither_skeleton/hurt3",
+                "sounds/mob/wither_skeleton/hurt4"
+            ],
+            "subtitle": "subtitles.moon.lich_hurt"
+        },
+        "moon.lich_death": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/wither_skeleton/death1",
+                "sounds/mob/wither_skeleton/death2"
+            ],
+            "subtitle": "subtitles.moon.lich_death"
+        },
+        "moon.lich_teleport": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/mob/evocation_illager/cast1",
+                "sounds/mob/evocation_illager/cast2"
+            ],
+            "subtitle": "subtitles.moon.lich_teleport"
+        },
+        "moon.blue_fireball_land": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/dig/basalt1",
+                "sounds/dig/basalt2",
+                "sounds/dig/basalt3",
+                "sounds/dig/basalt4",
+                "sounds/dig/basalt5"
+            ],
+            "subtitle": "subtitles.moon.blue_fireball_land"
+        },
+        "moon.obsidilith_teleport": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/mob/endermen/portal",
+                "sounds/mob/endermen/portal2"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_teleport"
+        },
+        "moon.obsidilith_death": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/step/basalt1",
+                "sounds/step/basalt2",
+                "sounds/step/basalt3",
+                "sounds/step/basalt4",
+                "sounds/step/basalt5",
+                "sounds/step/basalt6"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_death"
+        },
+        "moon.obsidilith_hurt": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/step/basalt1",
+                "sounds/step/basalt2",
+                "sounds/step/basalt3",
+                "sounds/step/basalt4",
+                "sounds/step/basalt5",
+                "sounds/step/basalt6"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_hurt"
+        },
+        "moon.obsidilith_wave": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/mob/ghast/fireball4"
+            ],
+            "subtitle": "subtitles.moon.obsidilith_wave"
+        },
+        "moon.soul_star": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/soul_star"
+            ],
+            "subtitle": "subtitles.moon.soul_star"
+        },
+        "moon.void_blossom_spike": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/void_blossom_spike"
+            ],
+            "subtitle": "subtitles.moon.void_blossom_spike"
+        },
+        "moon.spore_impact": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/spore_impact"
+            ],
+            "subtitle": "subtitles.moon.spore_impact"
+        },
+        "moon.petal_blade": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/petal_blade"
+            ],
+            "subtitle": "subtitles.moon.petal_blade"
+        },
+        "moon.void_blossom_burrow": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/void_blossom_burrow"
+            ],
+            "subtitle": "subtitles.moon.void_blossom_burrow"
+        },
+        "moon.spore_prepare": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/spore_prepare"
+            ],
+            "subtitle": "subtitles.moon.spore_prepare"
+        },
+        "moon.spike_wave_indicator": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/wave_indicator"
+            ],
+            "subtitle": "subtitles.moon.spike_wave_indicator"
+        },
+        "moon.spore_ball_land": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/slime/big1",
+                "sounds/mob/slime/big2",
+                "sounds/mob/slime/big3",
+                "sounds/mob/slime/big4"
+            ],
+            "subtitle": "subtitles.moon.spore_ball_land"
+        },
+        "moon.void_spike_indicator": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/spike_indicator"
+            ],
+            "subtitle": "subtitles.moon.void_spike_indicator"
+        },
+        "moon.void_blossom_hurt": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/step/vines1",
+                "sounds/step/vines2",
+                "sounds/step/vines3",
+                "sounds/step/vines4",
+                "sounds/step/vines5"
+            ],
+            "subtitle": "subtitles.moon.void_blossom_hurt"
+        },
+        "moon.void_blossom_fall": {
+            "category": "hostile",
+            "sounds": [
+                "sounds/moon/void_blossom_fall"
+            ],
+            "subtitle": "subtitles.moon.void_blossom_hurt"
+        },
+        "moon.earthdive_spear_throw": {
+            "category": "player",
+            "sounds": [
+                "sounds/moon/earthdive_spear_throw",
+                "sounds/moon/earthdive_spear_throw2"
+            ],
+            "subtitle": "subtitles.moon.earthdive_spear_throw"
+        },
+        "moon.charged_ender_pearl": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/mob/endermen/portal",
+                "sounds/mob/endermen/portal2"
+            ],
+            "subtitle": "subtitles.moon.charged_ender_pearl"
+        },
+        "moon.brimstone": {
+            "category": "neutral",
+            "sounds": [
+                "sounds/moon/brimstone"
+            ],
+            "subtitle": "subtitles.moon.brimstone"
+        }
+    }
+}

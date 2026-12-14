@@ -1,0 +1,39 @@
+{
+    "entity_sounds": {
+        "entities": {
+            "moon:obsidilith": {
+                "volume": 1.0,
+                "pitch": [0.8, 1.2],
+                "events": {
+                    "hurt": "moon.obsidilith_hurt",
+                    "death": "moon.obsidilith_death"
+                }
+            },
+            "moon:lich": {
+                "volume": 5.0,
+                "pitch": [0.8, 1.2],
+                "events": {
+                    "hurt": "moon.lich_hurt",
+                    "death": "moon.lich_death"
+                }
+            },
+            "moon:void_blossom": {
+                "volume": 1.5,
+                "pitch": [0.8, 1.2],
+                "events": {
+                    "hurt": "moon.void_blossom_hurt",
+                    "death": "moon.void_blossom_hurt"
+                }
+            },
+            "moon:gauntlet": {
+                "volume": 2.0,
+                "pitch": [0.8, 1.2],
+                "events": {
+                    "ambient": "moon.gauntlet_idle",
+                    "hurt": "moon.gauntlet_hurt",
+                    "death": "moon.gauntlet_death"
+                }
+            }
+        }
+    }
+}

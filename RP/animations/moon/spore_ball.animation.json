@@ -1,0 +1,14 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.moon.spore_ball.spin": {
+            "loop": true,
+            "bones": {
+                "root1": {
+                    "rotation": ["-(variable.impact_time < 0 ? query.life_time : variable.impact_time) * 100", 0, 0],
+                    "scale": "1 + math.pow(variable.impact_ticks / 60, 2)"
+                }
+            }
+        }
+    }
+}

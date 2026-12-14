@@ -1,0 +1,627 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.moon.gauntlet": {
+            "initial_state": "idle",
+            "states": {
+                "idle": {
+                    "animations": [
+                        "idle"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        }
+                    ]
+                },
+                "punch_loop": {
+                    "animations": [
+                        "punch_loop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        }
+                    ]
+                },
+                "laser_eye_loop": {
+                    "animations": [
+                        "laser_eye_loop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        }
+                    ]
+                },
+                "punch_start_a": {
+                    "animations": [
+                        "punch_start"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "punch_loop": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "punch_start_b": {
+                    "animations": [
+                        "punch_start"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "punch_loop": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "punch_stop_a": {
+                    "animations": [
+                        "punch_stop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "punch_stop_b": {
+                    "animations": [
+                        "punch_stop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "laser_eye_start_a": {
+                    "animations": [
+                        "laser_eye_start"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "laser_eye_loop": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "laser_eye_start_b": {
+                    "animations": [
+                        "laser_eye_start"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "laser_eye_loop": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "laser_eye_stop_a": {
+                    "animations": [
+                        "laser_eye_stop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "laser_eye_stop_b": {
+                    "animations": [
+                        "laser_eye_stop"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "swirl_punch_a": {
+                    "animations": [
+                        "swirl_punch"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "swirl_punch_b": {
+                    "animations": [
+                        "swirl_punch"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "cast_a": {
+                    "animations": [
+                        "cast"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "cast_b": {
+                    "animations": [
+                        "cast"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "death_a": {
+                    "animations": [
+                        "death"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_b": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                },
+                "death_b": {
+                    "animations": [
+                        "death"
+                    ],
+                    "on_entry": [
+                        "variable.anim_seq = query.mod.moon_gauntlet_anim_seq;"
+                    ],
+                    "transitions": [
+                        {
+                            "punch_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 1"
+                        },
+                        {
+                            "punch_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 2"
+                        },
+                        {
+                            "laser_eye_start_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 3"
+                        },
+                        {
+                            "laser_eye_stop_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 4"
+                        },
+                        {
+                            "swirl_punch_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 5"
+                        },
+                        {
+                            "cast_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 6"
+                        },
+                        {
+                            "death_a": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 7"
+                        },
+                        {
+                            "idle": "query.mod.moon_gauntlet_anim_seq != variable.anim_seq && query.mod.moon_gauntlet_anim == 8"
+                        },
+                        {
+                            "idle": "query.all_animations_finished"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

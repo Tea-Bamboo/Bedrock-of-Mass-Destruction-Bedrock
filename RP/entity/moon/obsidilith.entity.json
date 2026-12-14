@@ -1,0 +1,47 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:obsidilith",
+            "materials": {
+                "default": "entity_alphatest",
+                "armor": "charged_creeper"
+            },
+            "textures": {
+                "default": "textures/entity/moon/obsidilith",
+                "runes_grey": "textures/entity/moon/obsidilith_runes_grey",
+                "runes_orange": "textures/entity/moon/obsidilith_runes_orange",
+                "runes_red": "textures/entity/moon/obsidilith_runes_red",
+                "runes_comet_blue": "textures/entity/moon/obsidilith_runes_comet_blue",
+                "runes_ender_purple": "textures/entity/moon/obsidilith_runes_ender_purple",
+                "armor_white": "textures/entity/moon/obsidilith_armor_white",
+                "armor_orange": "textures/entity/moon/obsidilith_armor_orange",
+                "armor_red": "textures/entity/moon/obsidilith_armor_red",
+                "armor_comet_blue": "textures/entity/moon/obsidilith_armor_comet_blue",
+                "armor_ender_purple": "textures/entity/moon/obsidilith_armor_ender_purple"
+            },
+            "geometry": {
+                "default": "geometry.moon.obsidilith",
+                "armor": "geometry.moon.obsidilith_armor"
+            },
+            "animations": {
+                "summon": "animation.moon.obsidilith.summon",
+                "summon_controller": "controller.animation.moon.obsidilith.summon",
+                "armor_scale": "animation.moon.obsidilith.armor_scale",
+                "death_upright": "animation.moon.obsidilith.death_upright"
+            },
+            "scripts": {
+                "pre_animation": [
+                    "variable.armor_uv = query.life_time * 20.0 * math.random(0.0, 1.0);"
+                ],
+                "animate": ["summon_controller", "armor_scale", { "death_upright": "!query.is_alive" }]
+            },
+            "render_controllers": [
+                "controller.render.moon.obsidilith",
+                "controller.render.moon.obsidilith_runes",
+                "controller.render.moon.obsidilith_runes_lit",
+                { "controller.render.moon.obsidilith_armor": "query.mark_variant == 1" }
+            ]
+        }
+    }
+}

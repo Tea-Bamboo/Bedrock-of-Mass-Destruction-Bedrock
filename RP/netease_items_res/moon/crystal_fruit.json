@@ -1,0 +1,14 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "description": {
+            "identifier": "moon:crystal_fruit",
+            "category": "Items"
+        },
+        "components": {
+            "minecraft:icon": "moon:crystal_fruit",
+            "minecraft:hover_text_color": "aqua",
+            "minecraft:use_animation": "eat"
+        }
+    }
+}

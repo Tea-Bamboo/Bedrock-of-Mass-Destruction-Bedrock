@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.moon.obsidilith.summon": {
+            "initial_state": "summon",
+            "states": {
+                "summon": {
+                    "animations": ["summon"]
+                }
+            }
+        }
+    }
+}

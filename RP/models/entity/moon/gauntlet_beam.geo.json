@@ -1,0 +1,52 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.moon.gauntlet_beam",
+                "texture_width": 32,
+                "texture_height": 32,
+                "visible_bounds_width": 62,
+                "visible_bounds_height": 62,
+                "visible_bounds_offset": [0, 1.6, 0]
+            },
+            "bones": [
+                {"name": "beam_yaw", "pivot": [0, 25.6, 0]},
+                {"name": "beam_pitch", "parent": "beam_yaw", "pivot": [0, 25.6, 0]},
+                {"name": "beam_spin", "parent": "beam_pitch", "pivot": [0, 25.6, 0]},
+                {
+                    "name": "beam_body",
+                    "parent": "beam_spin",
+                    "pivot": [0, 25.6, 0],
+                    "cubes": [
+                        {"origin": [-3.2, 25.6, 0], "size": [6.4, 16, 0], "uv": {"north": {"uv": [0, 32], "uv_size": [16, -32]}}},
+                        {"origin": [0, 25.6, -3.2], "size": [0, 16, 6.4], "uv": {"east": {"uv": [0, 32], "uv_size": [16, -32]}}}
+                    ]
+                }
+            ]
+        },
+        {
+            "description": {
+                "identifier": "geometry.moon.gauntlet_beam_cap",
+                "texture_width": 32,
+                "texture_height": 32,
+                "visible_bounds_width": 62,
+                "visible_bounds_height": 62,
+                "visible_bounds_offset": [0, 1.6, 0]
+            },
+            "bones": [
+                {"name": "beam_yaw", "pivot": [0, 25.6, 0]},
+                {"name": "beam_pitch", "parent": "beam_yaw", "pivot": [0, 25.6, 0]},
+                {"name": "beam_spin", "parent": "beam_pitch", "pivot": [0, 25.6, 0]},
+                {
+                    "name": "beam_cap",
+                    "parent": "beam_spin",
+                    "pivot": [0, 25.6, 0],
+                    "cubes": [
+                        {"origin": [-3.2, 25.6, -3.2], "size": [6.4, 0, 6.4], "uv": {"up": {"uv": [16, 0], "uv_size": [16, 16]}}}
+                    ]
+                }
+            ]
+        }
+    ]
+}

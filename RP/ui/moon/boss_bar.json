@@ -1,0 +1,152 @@
+{
+  "namespace": "moon_boss_bar",
+
+  // 插在原版血条格子 hud.boss_health_panel 里 (见 RP/ui/hud_screen.json), 位置同原版 progress_bar_for_collections;
+  // 颜色, 刻度和节点贴图由脚本按 Config/BossBar.py 设置
+  "bar": {
+    "type": "panel",
+    "size": [ 182, 5 ],
+    "offset": [ 0, 10 ],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "visible": false,
+    "controls": [
+      {
+        "background": {
+          "type": "image",
+          "texture": "textures/ui/empty_progress_bar",
+          "layer": 1
+        }
+      },
+      {
+        "progress": {
+          "type": "image",
+          "texture": "textures/ui/filled_progress_bar",
+          "layer": 2,
+          "clip_direction": "left",
+          "clip_pixelperfect": false,
+          "bindings": [
+            {
+              "binding_name": "#progress_percentage",
+              "binding_name_override": "#clip_ratio",
+              "binding_type": "collection",
+              "binding_collection_name": "boss_bars"
+            }
+          ]
+        }
+      },
+      {
+        // 原作下界铁掌的 NOTCHED_6
+        "notches": {
+          "type": "image",
+          "texture": "textures/ui/moon/notched_6",
+          "layer": 3,
+          "visible": false
+        }
+      },
+      {
+        // 原作 NodeBossBarRenderer: stepped = (int)(192 * 向下取整到节点的血量比例) + 7, 只有 5 种取值, 各做一个变体按血量显示.
+        // 贴图第一行 (已通过) 画 u 0..stepped, 第二行 (未到达) 画 u stepped..192, 整体相对血条左上角 (-3, -1)
+        "nodes": {
+          "type": "panel",
+          "size": [ 182, 5 ],
+          "layer": 4,
+          "visible": false,
+          "controls": [
+            {
+              "step0@moon_boss_bar.node_step": {
+                "$visible_when": "(#moon_clip > 0.75)",
+                "$passed_size": [ 7, 7 ],
+                "$unreached_offset": [ 4, -1 ],
+                "$unreached_uv": [ 7, 7 ],
+                "$unreached_size": [ 185, 7 ]
+              }
+            },
+            {
+              "step1@moon_boss_bar.node_step": {
+                "$visible_when": "((#moon_clip > 0.5) and (not (#moon_clip > 0.75)))",
+                "$passed_size": [ 55, 7 ],
+                "$unreached_offset": [ 52, -1 ],
+                "$unreached_uv": [ 55, 7 ],
+                "$unreached_size": [ 137, 7 ]
+              }
+            },
+            {
+              "step2@moon_boss_bar.node_step": {
+                "$visible_when": "((#moon_clip > 0.25) and (not (#moon_clip > 0.5)))",
+                "$passed_size": [ 103, 7 ],
+                "$unreached_offset": [ 100, -1 ],
+                "$unreached_uv": [ 103, 7 ],
+                "$unreached_size": [ 89, 7 ]
+              }
+            },
+            {
+              "step3@moon_boss_bar.node_step": {
+                "$visible_when": "((#moon_clip > 0) and (not (#moon_clip > 0.25)))",
+                "$passed_size": [ 151, 7 ],
+                "$unreached_offset": [ 148, -1 ],
+                "$unreached_uv": [ 151, 7 ],
+                "$unreached_size": [ 41, 7 ]
+              }
+            },
+            {
+              // 满血: stepped = 199, 第二段宽度为负, 原作不画
+              "step4@moon_boss_bar.node_step": {
+                "$visible_when": "(not (#moon_clip > 0))",
+                "$passed_size": [ 199, 7 ],
+                "$unreached_offset": [ 0, 0 ],
+                "$unreached_uv": [ 0, 0 ],
+                "$unreached_size": [ 0, 0 ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  // #moon_clip 为原版的 #progress_percentage, 即进度条的裁剪比例 (1 - 血量比例)
+  "node_step": {
+    "type": "panel",
+    "size": [ 182, 5 ],
+    "controls": [
+      {
+        "passed": {
+          "type": "image",
+          "texture": "",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [ -3, -1 ],
+          "uv": [ 0, 0 ],
+          "uv_size": "$passed_size",
+          "size": "$passed_size"
+        }
+      },
+      {
+        "unreached": {
+          "type": "image",
+          "texture": "",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": "$unreached_offset",
+          "uv": "$unreached_uv",
+          "uv_size": "$unreached_size",
+          "size": "$unreached_size"
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#progress_percentage",
+        "binding_name_override": "#moon_clip",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "$visible_when",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}
