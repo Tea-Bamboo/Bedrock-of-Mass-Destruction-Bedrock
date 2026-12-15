@@ -1,0 +1,24 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "moon:levitation_block",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/blocks/moon/levitation_block"
+            },
+            "geometry": {
+                "default": "geometry.moon.levitation_block"
+            },
+            "animations": {
+                "rotate": "animation.moon.levitation_block.rotate"
+            },
+            "scripts": {
+                "animate": ["rotate"]
+            },
+            "render_controllers": ["controller.render.moon.levitation_block"]
+        }
+    }
+}

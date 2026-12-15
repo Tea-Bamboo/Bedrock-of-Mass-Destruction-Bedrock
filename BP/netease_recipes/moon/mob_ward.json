@@ -1,0 +1,19 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "moon:mob_ward"
+        },
+        "tags": ["crafting_table"],
+        "pattern": ["A", "H", "C"],
+        "key": {
+            "A": { "item": "moon:ancient_anima" },
+            "H": { "item": "moon:obsidian_heart" },
+            "C": { "item": "minecraft:obsidian" }
+        },
+        "unlock": [{ "item": "moon:ancient_anima" }, { "item": "moon:obsidian_heart" }],
+        "result": {
+            "item": "moon:mob_ward"
+        }
+    }
+}

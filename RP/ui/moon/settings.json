@@ -1,0 +1,395 @@
+{
+  "namespace": "moon_settings",
+  "main": {
+    "type": "screen",
+    "size": ["100%", "100%"],
+    "absorbs_input": true,
+    "is_showing_menu": true,
+    "is_modal": true,
+    "render_game_behind": true,
+    "render_only_when_topmost": false,
+    "should_steal_mouse": false,
+    "button_mappings": [
+      { "from_button_id": "button.menu_cancel", "to_button_id": "#moon_settings.close", "mapping_type": "global" },
+      { "from_button_id": "button.controller_back", "to_button_id": "#moon_settings.close", "mapping_type": "global" }
+    ],
+    "controls": [
+      {
+        "background": {
+          "type": "image",
+          "texture": "textures/ui/moon/ore_ui/settings/controls/white",
+          "color": [0, 0, 0],
+          "alpha": 0.65,
+          "size": ["100%", "100%"],
+          "nineslice_size": 0,
+          "fill": true,
+          "keep_ratio": false,
+          "layer": 0
+        }
+      },
+      { "panel@moon_settings.panel": {} }
+    ]
+  },
+  "panel": {
+    "type": "image",
+    "texture": "textures/ui/moon/ore_ui/dialog/panel",
+    "nineslice_size": 1,
+    "keep_ratio": false,
+    "size": ["100% - 32px", "100% - 20px"],
+    "max_size": [460, 300],
+    "layer": 1,
+    "controls": [
+      { "header@moon_settings.header": {} },
+      {
+        "body": {
+          "type": "panel",
+          "size": ["100% - 16px", "100% - 74px"],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [8, 34],
+          "layer": 2,
+          "controls": [
+            {
+              "sidebar": {
+                "type": "panel",
+                "size": ["30%", "100%"],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "controls": [
+                  { "background@moon_settings.inset": { "$inset_color": [0.19215686274509805, 0.19607843137254902, 0.2] } },
+                  { "navigation@moon_settings.navigation": {} }
+                ]
+              }
+            },
+            {
+              "content": {
+                "type": "panel",
+                "size": ["70% - 6px", "100%"],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "$scroll_view_port_size": ["100% - 2px", "100% - 2px"],
+                "$scroll_view_port_size_touch": ["100% - 2px", "100% - 2px"],
+                "$scroll_view_port_offset": [1, 1],
+                "$scroll_view_port_offset_touch": [1, 1],
+                "controls": [
+                  { "background@moon_settings.inset": { "$inset_color": [0.2823529411764706, 0.28627450980392155, 0.2901960784313726] } },
+                  {
+                    "scroll@moon_ore_common.scroll": {
+                      "size": ["100%", "100%"],
+                      "layer": 2,
+                      "$scrolling_content": "moon_settings.rows"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      { "footer@moon_settings.footer": {} }
+    ]
+  },
+  "inset": {
+    "type": "image",
+    "size": ["100%", "100%"],
+    "texture": "textures/ui/moon/ore_ui/settings/controls/white",
+    "color": [0.11764705882352941, 0.11764705882352941, 0.12156862745098039],
+    "nineslice_size": 0,
+    "fill": true,
+    "keep_ratio": false,
+    "layer": 1,
+    "controls": [
+      {
+        "fill": {
+          "type": "image",
+          "texture": "textures/ui/moon/ore_ui/settings/controls/white",
+          "color": "$inset_color",
+          "nineslice_size": 0,
+          "fill": true,
+          "keep_ratio": false,
+          "size": ["100% - 2px", "100% - 2px"],
+          "layer": 0
+        }
+      }
+    ]
+  },
+  "header": {
+    "type": "image",
+    "texture": "textures/ui/moon/ore_ui/dialog/header",
+    "nineslice_size": [1, 2, 1, 1],
+    "keep_ratio": false,
+    "size": ["100%", 26],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "layer": 2,
+    "controls": [
+      {
+        "title": {
+          "type": "label",
+          "text": "moon.settings.title",
+          "localize": true,
+          "color": [0.95, 0.95, 0.96],
+          "font_type": "smooth",
+          "backup_font_type": "unicode",
+          "shadow": false,
+          "layer": 3
+        }
+      },
+      {
+        "close@moon_ore_common.dialog_close_button": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [-5, 0],
+          "$close_button_action": "#moon_settings.close"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "type": "panel",
+    "size": ["100% - 16px", 32],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "offset": [0, -4],
+    "layer": 2,
+    "controls": [
+      {
+        "status": {
+          "type": "label",
+          "text": "",
+          "localize": false,
+          "size": ["100% - 90px", "default"],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [4, 0],
+          "color": [0.86, 0.86, 0.87],
+          "font_type": "smooth",
+          "backup_font_type": "unicode",
+          "font_scale_factor": 0.9,
+          "shadow": false,
+          "layer": 3
+        }
+      },
+      {
+        "save@moon_ore_common.primary": {
+          "$button_text": "moon.settings.save",
+          "$button_size": ["74px", "26px"],
+          "$button_action": "#moon_settings.action",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "visible": false
+        }
+      }
+    ]
+  },
+  "navigation": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": ["100% - 2px", "100%c"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [1, 1],
+    "layer": 2,
+    "controls": [
+      { "top_padding": { "type": "panel", "size": ["100%", "6px"] } },
+      {
+        "nav_general@moon_ore_common.nav_button": {
+          "$button_text": "moon.settings.category.general",
+          "$icon": "textures/items/moon/soul_star",
+          "$selected_binding": "#moon_settings.nav_general",
+          "$button_action": "#moon_settings.action"
+        }
+      },
+      {
+        "nav_lich@moon_ore_common.nav_button": {
+          "$button_text": "moon.settings.category.lich",
+          "$icon": "textures/items/moon/ancient_anima",
+          "$selected_binding": "#moon_settings.nav_lich",
+          "$button_action": "#moon_settings.action"
+        }
+      },
+      {
+        "nav_obsidilith@moon_ore_common.nav_button": {
+          "$button_text": "moon.settings.category.obsidilith",
+          "$icon": "textures/items/moon/obsidian_heart",
+          "$selected_binding": "#moon_settings.nav_obsidilith",
+          "$button_action": "#moon_settings.action"
+        }
+      },
+      {
+        "nav_gauntlet@moon_ore_common.nav_button": {
+          "$button_text": "moon.settings.category.gauntlet",
+          "$icon": "textures/items/moon/blazing_eye",
+          "$selected_binding": "#moon_settings.nav_gauntlet",
+          "$button_action": "#moon_settings.action"
+        }
+      },
+      {
+        "nav_voidBlossom@moon_ore_common.nav_button": {
+          "$button_text": "moon.settings.category.voidBlossom",
+          "$icon": "textures/items/moon/void_thorn",
+          "$selected_binding": "#moon_settings.nav_voidBlossom",
+          "$button_action": "#moon_settings.action"
+        }
+      }
+    ]
+  },
+  "rows": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": ["100%", "100%c"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left"
+  },
+
+  "row": {
+    "type": "image",
+    "texture": "textures/ui/moon/ore_ui/settings/controls/row",
+    "nineslice_size": [1, 1, 1, 1],
+    "fill": true,
+    "keep_ratio": false,
+    "$row_size|default": ["100%", "32px"],
+    "size": "$row_size"
+  },
+  "row_text": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": "$row_text_size",
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "offset": [12, 0],
+    "controls": [
+      { "title@moon_ore_common.row_title": { "offset": [0, 0], "$row_title": "", "$row_title_size": ["100%", "default"] } },
+      { "spacing": { "type": "panel", "size": ["100%", "2px"] } },
+      { "description@moon_ore_common.row_description": { "offset": [0, 0], "$row_description": "", "$row_description_size": ["100%", "default"] } }
+    ]
+  },
+  "edit_box@moon_ore_common.edit_box": {
+    "enabled": "#enabled",
+    "$text_edit_box_enabled_binding_type": "global",
+    "$text_box_enabled_binding_name": "#moon_settings.editable",
+    "$text_edit_box_content_binding_type": "none",
+    "$input_max_length": 12
+  },
+  "toggle@moon_ore_common.toggle": {
+    "controls": [
+      {
+        "this_toggle@moon_ore_common.toggle_state": {
+          "$toggle_binding_type": "none",
+          "$toggle_name": "#moon_settings.toggle",
+          "$toggle_enabled_binding_type": "global",
+          "$toggle_enabled_binding_name": "#moon_settings.editable"
+        }
+      },
+      {
+        "animated_thumb@moon_ore_common.toggle_thumb": {
+          "layer": 4,
+          "offset": [0, 0],
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "this_toggle",
+              "source_property_name": "#enabled",
+              "target_property_name": "#alpha",
+              "resolve_sibling_scope": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "group_row@moon_ore_common.group_header": {
+    "$group_text": ""
+  },
+  "title_row@moon_settings.row": {
+    "controls": [
+      { "text@moon_settings.row_text": { "$row_text_size": ["100% - 24px", "100%c"] } }
+    ]
+  },
+  "toggle_row@moon_settings.row": {
+    "controls": [
+      { "text@moon_settings.row_text": { "$row_text_size": ["100% - 64px", "100%c"] } },
+      { "toggle@moon_settings.toggle": { "anchor_from": "right_middle", "anchor_to": "right_middle", "offset": [-12, 0] } }
+    ]
+  },
+  "checkbox_row@moon_settings.row": {
+    "controls": [
+      { "text@moon_settings.row_text": { "$row_text_size": ["100% - 64px", "100%c"] } },
+      {
+        "checkbox@moon_ore_extras.checkbox": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [-18, 0],
+          "$toggle_binding_type": "none",
+          "$toggle_name": "#moon_settings.toggle",
+          "$toggle_enabled_binding_type": "global",
+          "$toggle_enabled_binding_name": "#moon_settings.editable"
+        }
+      }
+    ]
+  },
+  "input_row@moon_settings.row": {
+    "$row_size": ["100%", "40px"],
+    "controls": [
+      { "text@moon_settings.row_text": { "$row_text_size": ["100% - 112px", "100%c"] } },
+      {
+        "field": {
+          "type": "panel",
+          "size": ["84px", "20px"],
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [-12, 0],
+          "layer": 5,
+          "controls": [ { "edit_box@moon_settings.edit_box": { "$text_box_name": "#moon_settings.input" } } ]
+        }
+      }
+    ]
+  },
+  "slider_row@moon_ore_common.slider_row": {
+    "$row_title": "",
+    "$row_description": "",
+    "$slider_name": "#moon_settings.slider",
+    "$slider_value_binding_name": "#moon_settings.slider_value",
+    "$slider_steps_binding_type": "global",
+    "$slider_steps_binding_name": "#moon_settings.slider_steps",
+    "$slider_enabled_binding_type": "global",
+    "$slider_enabled_binding_name": "#moon_settings.editable",
+    "$value_text_binding": "#moon_settings.slider_text"
+  },
+  "entity_add_row@moon_settings.row": {
+    "$row_size": ["100%", "36px"],
+    "controls": [
+      {
+        "field": {
+          "type": "panel",
+          "size": ["100% - 92px", "20px"],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [12, 0],
+          "layer": 5,
+          "controls": [
+            {
+              "edit_box@moon_settings.edit_box": {
+                "$text_box_name": "#moon_settings.entity_input",
+                "$text_edit_box_text_type": "ExtendedASCII",
+                "$input_max_length": 64,
+                "$place_holder_text": "moon.settings.entity.placeholder"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "add@moon_ore_common.button": {
+          "$button_text": "moon.settings.add",
+          "$button_size": ["64px", "22px"],
+          "$button_action": "#moon_settings.action",
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [-12, 0]
+        }
+      }
+    ]
+  }
+}

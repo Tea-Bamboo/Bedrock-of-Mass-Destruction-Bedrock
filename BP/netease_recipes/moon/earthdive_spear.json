@@ -1,0 +1,19 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "moon:earthdive_spear"
+        },
+        "tags": ["crafting_table"],
+        "pattern": ["H", "V", "S"],
+        "key": {
+            "H": { "item": "moon:obsidian_heart" },
+            "V": { "item": "moon:void_thorn" },
+            "S": { "item": "minecraft:stick" }
+        },
+        "unlock": [{ "item": "moon:void_thorn" }, { "item": "moon:obsidian_heart" }],
+        "result": {
+            "item": "moon:earthdive_spear"
+        }
+    }
+}

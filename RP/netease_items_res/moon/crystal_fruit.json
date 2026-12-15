@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:crystal_fruit",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:crystal_fruit",

@@ -1,0 +1,16 @@
+{
+    "format_version": "1.8.0",
+    "animations": {
+        "animation.moon.earthdive_spear.brandish": {
+            "loop": true,
+            "bones": {
+                "rightarm": {
+                    "rotation": [ "this * -0.5 - 143.5", "-this", "-((math.cos(query.life_time * 103.2) * 2.865) + 2.865)" ]
+                },
+                "rightitem": {
+                    "rotation": [ 180.0, 0.0, 0.0 ]
+                }
+            }
+        }
+    }
+}

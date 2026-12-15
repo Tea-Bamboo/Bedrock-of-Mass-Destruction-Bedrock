@@ -1,0 +1,276 @@
+{
+  "namespace": "moon_ore_extras",
+  "checkbox": {
+    "$toggle_collection_detail_name|default": "",
+    "$toggle_focus_bind|default": "",
+    "tts_name": "$toggle_tts_name",
+    "sound_volume": 1.0,
+    "$toggle_focus_enabled|default": true,
+    "sound_name": "random.click",
+    "$toggle_binding_type|default": "global",
+    "$toggle_tts_value_binding_collection_name|default": "",
+    "tts_toggle_on": "$toggle_tts_toggle_on_text",
+    "$enable_directional_toggling|default": false,
+    "controls": [
+      {
+        "unchecked": {
+          "layer": 1,
+          "type": "image",
+          "texture": "$default_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "checked": {
+          "layer": 1,
+          "type": "image",
+          "texture": "$hover_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "unchecked_hover": {
+          "layer": 1,
+          "type": "image",
+          "texture": "$pressed_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "checked_hover": {
+          "layer": 1,
+          "type": "image",
+          "texture": "$pressed_no_hover_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "unchecked_locked": {
+          "alpha": 0.5,
+          "layer": 1,
+          "type": "image",
+          "texture": "$unchecked_locked_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "checked_locked": {
+          "alpha": 0.5,
+          "layer": 1,
+          "type": "image",
+          "texture": "$checked_locked_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "unchecked_locked_hover": {
+          "alpha": 0.5,
+          "layer": 1,
+          "type": "image",
+          "texture": "$unchecked_locked_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      },
+      {
+        "checked_locked_hover": {
+          "alpha": 0.5,
+          "layer": 1,
+          "type": "image",
+          "texture": "$checked_locked_texture",
+          "size": [
+            "100%",
+            "100%"
+          ]
+        }
+      }
+    ],
+    "$toggle_tts_override_toggle_value|default": "",
+    "default_focus_precedence": "$default_focus_precedence",
+    "unchecked_locked_control": "unchecked_locked",
+    "tts_ignore_count": false,
+    "tts_toggle_off": "$toggle_tts_toggle_off_text",
+    "focus_change_left": "$focus_override_left",
+    "checked_control": "checked",
+    "$toggle_enabled_binding_type|default": "none",
+    "$toggle_tts_header_binding_collection_name|default": "",
+    "property_bag": "$toggle_property_bag",
+    "$toggle_on_button|default": "toggle.toggle_on",
+    "$toggle_tts_header_binding_type|default": "none",
+    "$default_focus_precedence|default": 0,
+    "radio_toggle_group": "$radio_toggle_group",
+    "tts_control_type_order_priority": "$toggle_tts_type_priority",
+    "unchecked_hover_control": "unchecked_hover",
+    "focus_change_down": "$focus_override_down",
+    "focus_enabled": "$toggle_focus_enabled",
+    "$toggle_group_forced_index|default": -1,
+    "size": [
+      18,
+      18
+    ],
+    "$toggle_tts_index_priority|default": 150,
+    "$ignore_tts_enabled_bind|default": false,
+    "$tts_section_header|default": "",
+    "$toggle_group_default_selected|default": 0,
+    "$focus_override_right|default": "",
+    "$toggle_group_forced_index": -1,
+    "enable_directional_toggling": "$enable_directional_toggling",
+    "$radio_toggle_group|default": false,
+    "$toggle_tts_inherit_siblings|default": false,
+    "$toggle_enabled_binding_condition|default": "visible",
+    "$toggle_binding_condition|default": "visible",
+    "$toggle_enabled_binding_name|default": "#toggle_enabled",
+    "toggle_on_button": "$toggle_on_button",
+    "$toggle_default_state|default": false,
+    "checked_hover_control": "checked_hover",
+    "bindings": [
+      {
+        "binding_name_override": "#toggle_state",
+        "binding_type": "$toggle_binding_type",
+        "binding_collection_name": "$toggle_grid_collection_name",
+        "binding_condition": "$toggle_binding_condition",
+        "binding_name": "$toggle_state_binding_name"
+      },
+      {
+        "binding_name_override": "#enabled",
+        "binding_type": "$toggle_enabled_binding_type",
+        "binding_collection_name": "$toggle_grid_collection_name",
+        "binding_condition": "$toggle_enabled_binding_condition",
+        "binding_name": "$toggle_enabled_binding_name"
+      },
+      {
+        "binding_type": "$toggle_collection_details_type",
+        "binding_collection_name": "$toggle_collection_detail_name"
+      },
+      {
+        "binding_type": "$toggle_tts_header_binding_type",
+        "binding_collection_name": "$toggle_tts_header_binding_collection_name",
+        "binding_condition": "$toggle_tts_header_binding_condition",
+        "binding_name": "$toggle_tts_header"
+      },
+      {
+        "binding_type": "$toggle_tts_value_binding_type",
+        "binding_collection_name": "$toggle_tts_value_binding_collection_name",
+        "binding_condition": "$toggle_tts_value_binding_condition",
+        "binding_name": "$toggle_tts_override_toggle_value"
+      },
+      {
+        "ignored": "$ignore_tts_enabled_bind",
+        "binding_type": "$toggle_tts_enabled_binding_type",
+        "binding_name_override": "#focus_enabled",
+        "binding_name": "#tts_enabled"
+      },
+      {
+        "ignored": "(($toggle_focus_bind = '') and (not $ignore_tts_enabled_bind))",
+        "binding_type": "global",
+        "binding_name_override": "#focus_enabled",
+        "binding_name": "$toggle_focus_bind"
+      }
+    ],
+    "$toggle_property_bag|default": {
+      "#toggle_state": false
+    },
+    "$toggle_tts_name|default": "accessibility.toggle.tts.title",
+    "focus_change_right": "$focus_override_right",
+    "sound_pitch": 1.0,
+    "$focus_override_up|default": "",
+    "button_mappings": [
+      {
+        "to_button_id": "button.menu_select",
+        "from_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "to_button_id": "button.menu_ok",
+        "from_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      },
+      {
+        "ignored": "(not $allow_controller_back_button_mapping)",
+        "to_button_id": "button.controller_back",
+        "from_button_id": "button.controller_back",
+        "mapping_type": "focused"
+      },
+      {
+        "input_mode_condition": "gamepad_and_not_gaze",
+        "ignored": "(not $enable_directional_toggling)",
+        "to_button_id": "$toggle_off_button",
+        "from_button_id": "button.menu_left",
+        "mapping_type": "pressed"
+      },
+      {
+        "input_mode_condition": "gamepad_and_not_gaze",
+        "ignored": "(not $enable_directional_toggling)",
+        "to_button_id": "$toggle_on_button",
+        "from_button_id": "button.menu_right",
+        "mapping_type": "pressed"
+      }
+    ],
+    "unchecked_locked_hover_control": "unchecked_locked_hover",
+    "toggle_group_forced_index": "$toggle_group_forced_index",
+    "$pressed_no_hover_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_on_hover",
+    "type": "toggle",
+    "focus_magnet_enabled": true,
+    "$pressed_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_off_hover",
+    "$toggle_off_button|default": "toggle.toggle_off",
+    "$toggle_state_binding_name|default": "#toggle_state",
+    "toggle_group_default_selected": "$toggle_group_default_selected",
+    "$toggle_tts_header_binding_condition|default": "visible",
+    "unchecked_control": "unchecked",
+    "$toggle_collection_details_type|default": "none",
+    "checked_locked_hover_control": "checked_locked_hover",
+    "tts_override_control_value": "$toggle_tts_override_toggle_value",
+    "$focus_override_left|default": "",
+    "tts_index_priority": "$toggle_tts_index_priority",
+    "toggle_name": "$toggle_name",
+    "layer": 5,
+    "$focus_id|default": "",
+    "$focus_override_down|default": "",
+    "$toggle_tts_toggle_off_text|default": "accessibility.state.off",
+    "$hover_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_on",
+    "$toggle_tts_type_priority|default": -100,
+    "toggle_grid_collection_name": "$toggle_grid_collection_name",
+    "$toggle_tts_value_binding_type|default": "none",
+    "$toggle_tts_header|default": "",
+    "checked_locked_control": "checked_locked",
+    "$toggle_tts_value_binding_condition|default": "visible",
+    "$toggle_binding_type": "global",
+    "$toggle_grid_collection_name|default": "",
+    "focus_change_up": "$focus_override_up",
+    "focus_identifier": "$focus_id",
+    "$default_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_off",
+    "$checked_locked_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_on",
+    "tts_section_header": "$tts_section_header",
+    "$toggle_binding_condition": "always",
+    "$unchecked_locked_texture": "textures/ui/moon/ore_ui/settings/extras/controls/checkbox_off",
+    "$allow_controller_back_button_mapping|default": false,
+    "tts_inherit_siblings": "$toggle_tts_inherit_siblings",
+    "$toggle_view_binding_name": "this_toggle",
+    "toggle_off_button": "$toggle_off_button",
+    "$toggle_tts_enabled_binding_type|default": "none",
+    "toggle_default_state": "$toggle_default_state",
+    "tts_control_header": "$toggle_tts_header",
+    "$radio_toggle_group": false,
+    "$toggle_tts_toggle_on_text|default": "accessibility.state.on"
+  }
+}

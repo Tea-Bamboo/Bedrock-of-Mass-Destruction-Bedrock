@@ -1,0 +1,36 @@
+{
+  "namespace": "moon_ore_dialog",
+  "main": {
+    "type": "screen",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "absorbs_input": true,
+    "is_showing_menu": true,
+    "is_modal": true,
+    "render_game_behind": true,
+    "render_only_when_topmost": false,
+    "should_steal_mouse": false,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "#moon_ore_dialog.close",
+        "mapping_type": "global"
+      },
+      {
+        "from_button_id": "button.controller_back",
+        "to_button_id": "#moon_ore_dialog.close",
+        "mapping_type": "global"
+      }
+    ],
+    "controls": [
+      {
+        "mask@moon_ore_common.dialog_mask": {}
+      },
+      {
+        "panel@moon_ore_common.dialog_panel": {}
+      }
+    ]
+  }
+}

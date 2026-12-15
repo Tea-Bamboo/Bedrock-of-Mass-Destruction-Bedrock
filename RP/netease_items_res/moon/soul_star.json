@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:soul_star",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:soul_star"

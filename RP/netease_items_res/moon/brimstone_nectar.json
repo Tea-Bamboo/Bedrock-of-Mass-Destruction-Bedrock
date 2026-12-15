@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:brimstone_nectar",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:brimstone_nectar",

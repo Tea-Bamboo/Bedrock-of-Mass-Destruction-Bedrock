@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:blazing_eye",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:blazing_eye",

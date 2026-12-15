@@ -1,0 +1,9 @@
+{
+    "category": [
+        {
+            "name": "moon",
+            "labelText": "itemCategory.name.moon",
+            "icon": "textures/items/moon/soul_star"
+        }
+    ]
+}

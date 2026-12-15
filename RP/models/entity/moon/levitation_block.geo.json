@@ -18,10 +18,10 @@
 				{
 					"name": "crystalCage",
 					"parent": "bone",
-					"pivot": [0, 18, 0],
+					"pivot": [8, 18, 8],
 					"cubes": [
 						{
-							"origin": [-1.5, 16.5, -1.5],
+							"origin": [6.5, 16.5, 6.5],
 							"size": [3, 3, 3],
 							"uv": {
 								"north": {"uv": [40, 32], "uv_size": [3, 3]},
@@ -37,10 +37,10 @@
 				{
 					"name": "crystal",
 					"parent": "crystalCage",
-					"pivot": [0, 18, 0],
+					"pivot": [8, 18, 8],
 					"cubes": [
 						{
-							"origin": [-1, 17, -1],
+							"origin": [7, 17, 7],
 							"size": [2, 2, 2],
 							"uv": {
 								"north": {"uv": [44, 43], "uv_size": [2, 2]},

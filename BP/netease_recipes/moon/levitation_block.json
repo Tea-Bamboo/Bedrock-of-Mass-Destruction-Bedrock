@@ -1,0 +1,20 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "moon:levitation_block"
+        },
+        "tags": ["crafting_table"],
+        "pattern": [" A ", "GHG", "CCC"],
+        "key": {
+            "A": { "item": "moon:ancient_anima" },
+            "G": { "item": "minecraft:gold_ingot" },
+            "H": { "item": "moon:blazing_eye" },
+            "C": { "item": "minecraft:obsidian" }
+        },
+        "unlock": [{ "item": "moon:ancient_anima" }, { "item": "moon:blazing_eye" }],
+        "result": {
+            "item": "moon:levitation_block"
+        }
+    }
+}

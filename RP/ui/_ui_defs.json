@@ -1,5 +1,9 @@
 {
   "ui_defs": [
-    "ui/moon/boss_bar.json"
+    "ui/moon/boss_bar.json",
+    "ui/moon/ore_ui/common.json",
+    "ui/moon/ore_ui/extras.json",
+    "ui/moon/ore_ui/dialog.json",
+    "ui/moon/settings.json"
   ]
 }

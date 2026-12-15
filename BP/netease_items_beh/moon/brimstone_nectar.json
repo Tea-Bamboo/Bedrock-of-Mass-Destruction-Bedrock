@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:brimstone_nectar",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:max_stack_size": 64,

@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:obsidian_heart",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:obsidian_heart",

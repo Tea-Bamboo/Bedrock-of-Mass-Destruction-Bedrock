@@ -1,30 +1,30 @@
 {
-    "format_version":  2,
-    "header":  {
-                   "description":  "Bosses of Mass Destruction 的 1:1 移植",
-                   "name":  "祸乱鬼魅",
-                   "uuid":  "9235d5a9-301a-4f12-8c08-9a632427d8f8",
-                   "version":  [
-                                   0,
-                                   0,
-                                   1
-                               ],
-                   "min_engine_version":  [
-                                              1,
-                                              20,
-                                              0
-                                          ]
-               },
-    "modules":  [
-                    {
-                        "description":  "Bosses of Mass Destruction 的 1:1 移植",
-                        "type":  "resources",
-                        "uuid":  "1ff78333-f2ef-4c05-8ce8-b895b1c050b3",
-                        "version":  [
-                                        0,
-                                        0,
-                                        1
-                                    ]
-                    }
-                ]
+  "format_version": 2,
+  "header": {
+    "description": "Bosses of Mass Destruction 的 1:1 移植",
+    "name": "祸乱鬼魅",
+    "uuid": "9235d5a9-301a-4f12-8c08-9a632427d8f8",
+    "version": [
+      0,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Bosses of Mass Destruction 的 1:1 移植",
+      "type": "resources",
+      "uuid": "1ff78333-f2ef-4c05-8ce8-b895b1c050b3",
+      "version": [
+        0,
+        0,
+        2
+      ]
+    }
+  ]
 }

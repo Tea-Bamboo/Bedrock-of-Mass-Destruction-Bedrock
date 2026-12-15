@@ -1,0 +1,19 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "moon:blast_amplifier"
+        },
+        "tags": ["crafting_table"],
+        "pattern": ["CCC", "CEC", "CHC"],
+        "key": {
+            "C": { "item": "minecraft:obsidian" },
+            "E": { "item": "moon:blazing_eye" },
+            "H": { "item": "moon:obsidian_heart" }
+        },
+        "unlock": [{ "item": "moon:obsidian_heart" }, { "item": "moon:blazing_eye" }],
+        "result": {
+            "item": "moon:monolith_block"
+        }
+    }
+}

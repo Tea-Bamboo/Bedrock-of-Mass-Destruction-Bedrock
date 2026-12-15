@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:earthdive_spear",
-            "category": "Items",
+            "category": "moon",
             "custom_item_type": "ranged_weapon"
         },
         "components": {

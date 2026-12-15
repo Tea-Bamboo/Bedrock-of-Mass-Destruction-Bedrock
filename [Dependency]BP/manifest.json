@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "祸乱鬼魅前置的行为包。",
+    "name": "祸乱鬼魅前置",
+    "uuid": "c9e99c1a-0a8b-427f-9fec-11db7c807f65",
+    "version": [
+      0,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "祸乱鬼魅前置的行为包。",
+      "type": "data",
+      "uuid": "e53f0edd-8d10-468d-8aaa-150c0f1f4e1c",
+      "version": [
+        0,
+        0,
+        2
+      ]
+    }
+  ]
+}

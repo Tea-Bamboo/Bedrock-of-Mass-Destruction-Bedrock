@@ -1,0 +1,44 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.moon.levitation_block_base",
+                "texture_width": 16,
+                "texture_height": 16
+            },
+            "bones": [
+                {
+                    "name": "base",
+                    "pivot": [0, 0, 0],
+                    "cubes": [
+                        {
+                            "origin": [-8, 0, -8],
+                            "size": [16, 2, 16],
+                            "uv": {
+                                "north": {"uv": [8, 9], "uv_size": [4, 0.5]},
+                                "east": {"uv": [8, 9.5], "uv_size": [4, 0.5]},
+                                "south": {"uv": [10, 0], "uv_size": [4, 0.5]},
+                                "west": {"uv": [10, 0.5], "uv_size": [4, 0.5]},
+                                "up": {"uv": [0, 0], "uv_size": [4, 4]},
+                                "down": {"uv": [0, 8], "uv_size": [4, -4]}
+                            }
+                        },
+                        {
+                            "origin": [-6, 2, -6],
+                            "size": [12, 12, 12],
+                            "uv": {
+                                "north": {"uv": [4, 0], "uv_size": [3, 3]},
+                                "east": {"uv": [4, 3], "uv_size": [3, 3]},
+                                "south": {"uv": [4, 6], "uv_size": [3, 3]},
+                                "west": {"uv": [7, 0], "uv_size": [3, 3]},
+                                "up": {"uv": [7, 3], "uv_size": [3, 3]},
+                                "down": {"uv": [7, 9], "uv_size": [3, -3]}
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

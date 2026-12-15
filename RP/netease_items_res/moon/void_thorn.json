@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:void_thorn",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:void_thorn",

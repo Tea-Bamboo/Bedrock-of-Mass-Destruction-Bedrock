@@ -4,7 +4,7 @@
         "description": {
             "identifier": "moon:mob_ward",
             "menu_category": {
-                "category": "none"
+                "category": "moon"
             },
             "states": {
                 "moon:part": ["bottom", "middle", "top"],
@@ -23,7 +23,7 @@
             "minecraft:movable": {
                 "movement_type": "immovable"
             },
-            "minecraft:loot": "loot_tables/empty.json",
+            "minecraft:loot": "loot_tables/moon/blocks/mob_ward.json",
             "minecraft:map_color": "#191919",
             "minecraft:light_emission": 15,
             "minecraft:light_dampening": 0,
@@ -65,12 +65,6 @@
             }
         },
         "permutations": [
-            {
-                "condition": "q.block_state('moon:part') == 'bottom'",
-                "components": {
-                    "minecraft:loot": "loot_tables/moon/blocks/mob_ward.json"
-                }
-            },
             {
                 "condition": "q.block_state('moon:part') == 'top'",
                 "components": {

@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:ancient_anima",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:ancient_anima",

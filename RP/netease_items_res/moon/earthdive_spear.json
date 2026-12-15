@@ -3,7 +3,7 @@
     "minecraft:item": {
         "description": {
             "identifier": "moon:earthdive_spear",
-            "category": "Items"
+            "category": "moon"
         },
         "components": {
             "minecraft:icon": "moon:earthdive_spear"

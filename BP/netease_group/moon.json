@@ -1,0 +1,23 @@
+{
+    "groups": [
+        {
+            "group_name": "itemGroup.name.moon",
+            "icon": "moon:soul_star",
+            "list": [
+                "moon:mob_ward",
+                "moon:monolith_block",
+                "moon:levitation_block",
+                "moon:void_lily",
+                "moon:soul_star",
+                "moon:ancient_anima",
+                "moon:blazing_eye",
+                "moon:obsidian_heart",
+                "moon:earthdive_spear",
+                "moon:void_thorn",
+                "moon:crystal_fruit",
+                "moon:charged_ender_pearl",
+                "moon:brimstone_nectar"
+            ]
+        }
+    ]
+}

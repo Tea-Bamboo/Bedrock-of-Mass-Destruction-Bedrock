@@ -32,5 +32,12 @@
     },
     "moon:monolith_block": {
         "sound": "stone"
+    },
+    "moon:levitation_block": {
+        "sound": "stone",
+        "client_entity": {
+            "identifier": "moon:levitation_block",
+            "hand_model_use_client_entity": false
+        }
     }
 }

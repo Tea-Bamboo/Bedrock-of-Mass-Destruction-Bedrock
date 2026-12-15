@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "祸乱鬼魅前置的资源包。",
+    "name": "祸乱鬼魅前置",
+    "uuid": "fcbda92a-eea8-40d7-aefa-91b5f77007fe",
+    "version": [
+      0,
+      0,
+      2
+    ],
+    "min_engine_version": [
+      1,
+      20,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "祸乱鬼魅前置的资源包。",
+      "type": "resources",
+      "uuid": "c86dc6d4-dca8-4c4e-8dbd-68cb9d6e4360",
+      "version": [
+        0,
+        0,
+        2
+      ]
+    }
+  ]
+}
